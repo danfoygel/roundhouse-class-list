@@ -672,5 +672,29 @@
   "name": "3D Printing 101: Bambu Lab X1 & H2D",
   "start": "2026-12-21T01:00:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-11-29T20:29:36Z",
+  "type": "capacity_changed",
+  "class_id": "cinst_113QRWkf6Krz16t4CD",
+  "name": "Intro to Gas Tungsten Arc Welding - Tig",
+  "start": "2026-12-07T01:00:00Z",
+  "kind": "c",
+  "detail": {
+   "was_capacity": 5,
+   "capacity": 6
+  }
+ },
+ {
+  "at": "2026-11-29T20:29:36Z",
+  "type": "capacity_changed",
+  "class_id": "cinst_113QRWkf6Krz16t4DE",
+  "name": "Intro to Gas Tungsten Arc Welding - Tig",
+  "start": "2026-12-08T01:00:00Z",
+  "kind": "c",
+  "detail": {
+   "was_capacity": 5,
+   "capacity": 6
+  }
  }
 ]

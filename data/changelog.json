@@ -696,5 +696,45 @@
    "was_capacity": 5,
    "capacity": 6
   }
+ },
+ {
+  "at": "2026-11-30T08:19:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6HG",
+  "name": "Butcher Blocks for Beginners",
+  "start": "2026-12-12T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-11-30T08:19:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6JH",
+  "name": "Butcher Blocks for Beginners",
+  "start": "2026-12-13T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-11-30T08:19:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6GF",
+  "name": "CNC ShopBot Router 101 - Vcarve Software Basics",
+  "start": "2027-01-06T17:00:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-11-30T08:19:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6ED",
+  "name": "CNC Shopbot Router 102: Machine Operation",
+  "start": "2027-01-09T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-11-30T08:19:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6FE",
+  "name": "CNC Shopbot Router 102: Machine Operation",
+  "start": "2027-01-10T01:30:00Z",
+  "kind": "c"
  }
 ]

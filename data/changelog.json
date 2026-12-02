@@ -752,5 +752,13 @@
   "name": "Lathe 101: Make a Hanging Ornament",
   "start": "2026-12-22T17:00:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-12-02T02:24:31Z",
+  "type": "fully_booked",
+  "class_id": "cinst_113QRWkf6Krz16t6GF",
+  "name": "CNC ShopBot Router 101 - Vcarve Software Basics",
+  "start": "2027-01-06T17:00:00Z",
+  "kind": "c"
  }
 ]

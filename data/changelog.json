@@ -760,5 +760,21 @@
   "name": "CNC ShopBot Router 101 - Vcarve Software Basics",
   "start": "2027-01-06T17:00:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-12-03T07:15:31Z",
+  "type": "spot_opened",
+  "class_id": "cinst_113QRWkf6Krz16t6GF",
+  "name": "CNC ShopBot Router 101 - Vcarve Software Basics",
+  "start": "2027-01-06T17:00:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-03T07:15:31Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6ML",
+  "name": "3D Printing 101: Bambu Lab X1 & H2D",
+  "start": "2027-01-11T01:30:00Z",
+  "kind": "c"
  }
 ]

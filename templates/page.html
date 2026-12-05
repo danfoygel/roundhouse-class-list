@@ -181,6 +181,42 @@ h1 {
 .cat { margin: 0; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pine); }
 .toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); cursor: pointer; user-select: none; }
 .toggle input { width: 16px; height: 16px; accent-color: var(--pine); margin: 0; }
+.search { position: relative; display: block; }
+.search svg { position: absolute; left: 12px; top: 50%; width: 16px; height: 16px; transform: translateY(-50%); fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.search input {
+  width: 100%;
+  font: inherit;
+  font-size: 15px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 38px 8px 36px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.search input::placeholder { color: var(--muted); }
+.search input:hover { border-color: var(--muted); }
+.search input:focus-visible { outline: none; border-color: var(--focus); box-shadow: 0 0 0 2px var(--focus); }
+.search input::-webkit-search-cancel-button { display: none; } /* replaced by .search-clear, which looks the same everywhere */
+.search-clear {
+  all: unset;
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--muted);
+  cursor: pointer;
+}
+.search-clear[hidden] { display: none; }
+.search-clear:hover { color: var(--ink); background: var(--gray-soft); }
+.search-clear:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.search-clear svg { position: static; transform: none; width: 14px; height: 14px; stroke: currentColor; }
 
 /* month rail */
 .month {
@@ -546,6 +582,13 @@ footer p { margin: 0 0 6px; }
   </dialog>
 
   <div class="filters" id="filters">
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="search" id="search" placeholder="Search classes, instructors, shops…" aria-label="Search events" autocomplete="off" spellcheck="false" enterkeyhint="search">
+    <button type="button" class="search-clear" id="searchClear" aria-label="Clear search" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
   <div class="controls">
     <div class="seg" role="group" aria-label="Filter classes" id="seg"></div>
     <div class="toggles">
@@ -723,12 +766,28 @@ let filter = "all";
 let cat = "all";
 let showWaitlisted = true;
 let showCancelled = false;
+let query = "";
+
+// Search box: every word typed must appear somewhere in the event's title, subtitle, shop, type,
+// instructor, description, or session dates. Case and accents are ignored ("ceramique" finds "Céramique").
+const fold = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+for (const c of items) {
+  c.haystack = fold([c.title, c.sub, c.cat, KIND_LABEL[c.kind], c.inst, ...c.desc,
+    ...c.sessions.map((s) => `${s.dow} ${s.mon} ${s.day}`)].filter(Boolean).join(" \n "));
+}
+let queryTerms = [];
+function setQuery(text) {
+  query = text;
+  queryTerms = fold(text).split(/\s+/).filter(Boolean);
+  document.getElementById("searchClear").hidden = !text;
+}
+const matchesQuery = (c) => queryTerms.every((t) => c.haystack.includes(t));
 
 // Filter settings live in the page address so a filtered view can be shared, for example
 //   ?type=classes&waitlisted=0          classes that can still be booked
 //   ?type=members&shop=wood-shop        wood shop member sessions
 //   type: classes | members | public    shop: textiles, metal-shop, wood-shop, skill-share, jewelry, tech-shop, other
-//   waitlisted=0 hides waitlisted events; cancelled=1 shows cancelled ones
+//   waitlisted=0 hides waitlisted events; cancelled=1 shows cancelled ones; q=lathe is the search box
 const TYPE_PARAM = { classes: "c", members: "m", public: "p" };
 const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 function readUrl() {
@@ -737,20 +796,23 @@ function readUrl() {
   cat = CAT_ORDER.find((name) => slug(name) === q.get("shop")) || "all";
   showWaitlisted = q.get("waitlisted") !== "0";
   showCancelled = q.get("cancelled") === "1";
+  setQuery(q.get("q") || "");
+  document.getElementById("search").value = query;
   document.getElementById("showWaitlisted").checked = showWaitlisted;
   document.getElementById("showCancelled").checked = showCancelled;
 }
 function writeUrl() {
   const q = new URLSearchParams(location.search);
-  for (const key of ["type", "shop", "waitlisted", "cancelled"]) q.delete(key);
+  for (const key of ["type", "shop", "waitlisted", "cancelled", "q"]) q.delete(key);
   const type = Object.keys(TYPE_PARAM).find((k) => TYPE_PARAM[k] === filter);
   if (type) q.set("type", type);
   if (cat !== "all") q.set("shop", slug(cat));
   if (!showWaitlisted) q.set("waitlisted", "0");
   if (showCancelled) q.set("cancelled", "1");
-  const query = q.toString();
+  if (query.trim()) q.set("q", query.trim());
+  const qs = q.toString();
   try {
-    history.replaceState(null, "", location.pathname + (query ? "?" + query : "") + location.hash);
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
   } catch (e) { /* a sandboxed preview can't change its address; the filters still work */ }
 }
 
@@ -847,7 +909,7 @@ function tile(c) {
 
 function render() {
   writeUrl();
-  const visible = items.filter((c) => (filter === "all" || c.kind === filter) && (cat === "all" || c.cat === cat) && (showCancelled || c.status !== "x") && (showWaitlisted || c.status !== "w"));
+  const visible = items.filter((c) => (filter === "all" || c.kind === filter) && (cat === "all" || c.cat === cat) && (showCancelled || c.status !== "x") && (showWaitlisted || c.status !== "w") && matchesQuery(c));
   const groups = new Map();
   for (const c of visible) {
     if (!groups.has(c.monthKey)) groups.set(c.monthKey, []);
@@ -855,7 +917,9 @@ function render() {
   }
   const out = document.getElementById("out");
   if (!visible.length) {
-    out.innerHTML = `<p class="empty">No classes match these filters.</p>`;
+    out.innerHTML = queryTerms.length
+      ? `<p class="empty">Nothing matches “${esc(query.trim())}”${filter !== "all" || cat !== "all" || !showWaitlisted ? " with these filters" : ""}.</p>`
+      : `<p class="empty">No classes match these filters.</p>`;
     return;
   }
   out.innerHTML = [...groups].map(([m, list]) =>
@@ -888,8 +952,8 @@ document.getElementById("out").addEventListener("beforetoggle", (e) => {
 }, true);
 
 function renderControls() {
-  // Each row counts what you would see if you picked that chip, given the other row and the two checkboxes.
-  const shown = items.filter((c) => (showCancelled || c.status !== "x") && (showWaitlisted || c.status !== "w"));
+  // Each row counts what you would see if you picked that chip, given the other row, the two checkboxes, and the search box.
+  const shown = items.filter((c) => (showCancelled || c.status !== "x") && (showWaitlisted || c.status !== "w") && matchesQuery(c));
   const byCat = shown.filter((c) => cat === "all" || c.cat === cat);
   const byKind = shown.filter((c) => filter === "all" || c.kind === filter);
   const counts = { all: byCat.length };
@@ -904,7 +968,7 @@ function renderControls() {
     .concat(CAT_ORDER.map((k) => chip("data-c", k, k, byKind.filter((c) => c.cat === k).length, cat === k))).join("");
   cats.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => { cat = b.dataset.c; renderControls(); render(); }));
   // The checkboxes count what they would add to the current type and shop selection.
-  const inScope = items.filter((c) => (filter === "all" || c.kind === filter) && (cat === "all" || c.cat === cat));
+  const inScope = items.filter((c) => (filter === "all" || c.kind === filter) && (cat === "all" || c.cat === cat) && matchesQuery(c));
   document.getElementById("waitlistedLabel").textContent = `Show waitlisted (${inScope.filter((c) => c.status === "w").length})`;
   document.getElementById("cancelledLabel").textContent = `Show cancelled (${inScope.filter((c) => c.status === "x").length})`;
   syncFiltersHeight();
@@ -912,6 +976,21 @@ function renderControls() {
 
 document.getElementById("showWaitlisted").addEventListener("change", (e) => { showWaitlisted = e.target.checked; renderControls(); render(); });
 document.getElementById("showCancelled").addEventListener("change", (e) => { showCancelled = e.target.checked; renderControls(); render(); });
+
+const searchInput = document.getElementById("search");
+searchInput.addEventListener("input", () => { setQuery(searchInput.value); renderControls(); render(); });
+searchInput.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && searchInput.value) { e.preventDefault(); clearSearch(); }
+  // Enter on a phone keyboard: drop the keyboard so the results are visible.
+  if (e.key === "Enter") searchInput.blur();
+});
+function clearSearch() {
+  searchInput.value = "";
+  setQuery("");
+  renderControls();
+  render();
+}
+document.getElementById("searchClear").addEventListener("click", () => { clearSearch(); searchInput.focus(); });
 
 document.getElementById("logo").src = LOGO;
 
@@ -1080,6 +1159,7 @@ function goToEvent(match) {
   if (cat !== "all" && cat !== match.cat) cat = "all";
   if (match.status === "x") showCancelled = true;
   if (match.status === "w") showWaitlisted = true;
+  if (!matchesQuery(match)) { searchInput.value = ""; setQuery(""); }
   document.getElementById("showWaitlisted").checked = showWaitlisted;
   document.getElementById("showCancelled").checked = showCancelled;
   renderControls();

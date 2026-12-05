@@ -34,6 +34,8 @@ Use the "All Types" filter at the top to narrow the list to just one of these.
 
 ## Filtering
 
+The search box at the top filters the list as you type: every word must appear somewhere in an
+event's title, shop, type, instructor, description, or dates (case and accents don't matter).
 Filter buttons let you narrow by type and by shop, and checkboxes show or hide waitlisted and
 cancelled events. The filters you choose are saved in the page address, so you can bookmark or
 share a specific view — for example, the classes you can still book directly, or just the wood
@@ -45,6 +47,7 @@ shop's member sessions.
 | `shop` | `textiles`, `metal-shop`, `wood-shop`, `skill-share`, `jewelry`, `tech-shop`, `ceramics`, `other` (whichever shops have events) | all shops |
 | `waitlisted` | `0` hides waitlisted events | shown |
 | `cancelled` | `1` shows cancelled events | hidden |
+| `q` | search text, e.g. `q=lathe` | no search |
 
 For example, `?type=classes&waitlisted=0` is the classes you can still book directly, and
 `?type=members&shop=wood-shop` is the wood shop's member sessions.

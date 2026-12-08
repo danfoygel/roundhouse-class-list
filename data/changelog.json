@@ -792,5 +792,93 @@
   "name": "Metal Shop Mentor Hours",
   "start": "2026-12-08T22:00:00Z",
   "kind": "m"
+ },
+ {
+  "at": "2026-12-08T18:21:59Z",
+  "type": "capacity_changed",
+  "class_id": "cinst_113QRWkf6Krz16t4LM",
+  "name": "Intro to Gas Tungsten Arc Welding - Tig",
+  "start": "2026-12-15T17:00:00Z",
+  "kind": "c",
+  "detail": {
+   "was_capacity": 6,
+   "capacity": 4
+  }
+ },
+ {
+  "at": "2026-12-08T18:21:59Z",
+  "type": "capacity_changed",
+  "class_id": "cinst_113QRWkf6Krz16t4MN",
+  "name": "Intro to Gas Tungsten Arc Welding - Tig",
+  "start": "2026-12-16T17:00:00Z",
+  "kind": "c",
+  "detail": {
+   "was_capacity": 6,
+   "capacity": 4
+  }
+ },
+ {
+  "at": "2026-12-08T18:21:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6XW",
+  "name": "Learn to Watercolor: Snow",
+  "start": "2027-01-17T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-08T18:21:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6NM",
+  "name": "Metal Shop 101",
+  "start": "2027-01-18T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-08T18:21:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6WV",
+  "name": "Learn to Watercolor: Snow",
+  "start": "2027-01-18T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-08T18:21:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6PN",
+  "name": "Metal Shop 101",
+  "start": "2027-01-19T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-08T18:21:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6UT",
+  "name": "Introduction to Basic MIG Welding",
+  "start": "2027-01-30T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-08T18:21:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6QP",
+  "name": "Metal Shop 101",
+  "start": "2027-02-22T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-08T18:21:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6RQ",
+  "name": "Metal Shop 101",
+  "start": "2027-02-23T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-08T18:21:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6VU",
+  "name": "Introduction to Basic MIG Welding",
+  "start": "2027-03-06T01:30:00Z",
+  "kind": "c"
  }
 ]

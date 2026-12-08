@@ -784,5 +784,13 @@
   "name": "Metal Shop Mentor Hours",
   "start": "2026-12-29T22:00:00Z",
   "kind": "m"
+ },
+ {
+  "at": "2026-12-08T01:58:24Z",
+  "type": "removed",
+  "class_id": "cinst_113QRWkf6Krz16syBH",
+  "name": "Metal Shop Mentor Hours",
+  "start": "2026-12-08T22:00:00Z",
+  "kind": "m"
  }
 ]

@@ -880,5 +880,21 @@
   "name": "Introduction to Basic MIG Welding",
   "start": "2027-03-06T01:30:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-12-09T03:24:15Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6aZ",
+  "name": "Learn to Watercolor: Trees",
+  "start": "2027-01-30T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-09T03:24:15Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6ba",
+  "name": "Learn to Watercolor: Trees",
+  "start": "2027-01-31T01:30:00Z",
+  "kind": "c"
  }
 ]

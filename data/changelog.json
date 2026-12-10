@@ -896,5 +896,101 @@
   "name": "Learn to Watercolor: Trees",
   "start": "2027-01-31T01:30:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "removed",
+  "class_id": "cinst_113QRWkf6Krz16t6HG",
+  "name": "Butcher Blocks for Beginners",
+  "start": "2026-12-12T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "removed",
+  "class_id": "cinst_113QRWkf6Krz16t6JH",
+  "name": "Butcher Blocks for Beginners",
+  "start": "2026-12-13T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6cb",
+  "name": "Wood Shop 101",
+  "start": "2027-01-11T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6dc",
+  "name": "Wood Shop 101",
+  "start": "2027-01-12T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6ih",
+  "name": "Wood Shop 102 - Make a Picture Frame",
+  "start": "2027-01-25T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6ji",
+  "name": "Wood Shop 102 - Make a Picture Frame",
+  "start": "2027-01-26T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6ed",
+  "name": "Wood Shop 101",
+  "start": "2027-02-08T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6fe",
+  "name": "Wood Shop 101",
+  "start": "2027-02-09T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6kj",
+  "name": "Wood Shop 102 - Make a Picture Frame",
+  "start": "2027-02-22T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6mk",
+  "name": "Wood Shop 102 - Make a Picture Frame",
+  "start": "2027-02-23T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6gf",
+  "name": "Wood Shop 101",
+  "start": "2027-03-08T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-10T02:59:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6hg",
+  "name": "Wood Shop 101",
+  "start": "2027-03-09T01:30:00Z",
+  "kind": "c"
  }
 ]

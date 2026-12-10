@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-09T11:18:04Z",
+  "fetched_at": "2026-12-10T02:59:05Z",
   "widget_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/d2308654707/schedule",
   "timezone": "America/Los_Angeles",
   "first_day": "2026-12-09",
@@ -504,58 +504,6 @@
  ],
  "classes": [
   {
-   "id": "cinst_113QRWkf6Krz16t5WW",
-   "name": "CNC Boss Laser Mentor Hours - Members Only",
-   "description": "<p style=\"text-align: left\"><strong>CNC Boss Laser Mentor Hours are to help active Roundhouse members who have taken our CNC Boss Laser 101 course and need guidance on a project.</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Come with your design and materials ready to work with our expert volunteers for mentored help on Lightburn and Boss Laser machine operation. Free to members.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please only sign up if you need guidance on a project and for one hour and leave space for everyone.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>You MUST have taken our Boss Laser 101 workshop and be an active Roundhouse Member in order to sign up for Mentor Hours.</strong></p>",
-   "classGroupId": "csch_113QRWkf6Krz16jkgs",
-   "capacity": 1,
-   "numberRegistered": 0,
-   "availableOnlineBookings": 1,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
-   "classServiceId": "csvc_113QRWkf6Krz16jB7s",
-   "startDateTime": "2026-12-10T01:00:00.0000000Z",
-   "duration": 30,
-   "endDateTime": "2026-12-10T01:30:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFa1C",
-     "displayLabel": "James  Cole"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    }
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-09T08:00:00Z",
-   "bookingWindowEnd": "2026-12-10T01:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": []
-  },
-  {
    "id": "cinst_113QRWkf6Krz16spp4",
    "name": "Textiles Open Studio - Members Only",
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
@@ -598,58 +546,6 @@
    "earlyAccessUpToDays": null,
    "earlyAccessMembershipIds": [],
    "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": []
-  },
-  {
-   "id": "cinst_113QRWkf6Krz16t6HG",
-   "name": "Butcher Blocks for Beginners- $115 all materials included-2 sessions ",
-   "description": "<div><strong>Butcher Blocks for Beginners&nbsp;</strong>$115 all materials included</div>\n<div>2 sessions</div>\n<div>&nbsp;</div>\n<div>This two-day class will walk you through all the steps in making a beautiful butcher block cutting board.&nbsp;</div>\n<div>&nbsp;</div>\n<div>This class will provide an introduction to the Wood Shop using the Butcher Block cutting board as a project.</div>\n<div>&nbsp;</div>\n<div>The course will cover the different types of wood you can use and address the difference and between domestic and exotic, light and dark wood species.</div>\n<div>&nbsp;</div>\n<div>You will be instructed on how to prepare your wood, including the cutting, milling, and attachment.</div>\n<div>&nbsp;</div>\n<div>The 2nd class will be focused on finishing: planner action, orbit sander, mineral oil, cleaning, how to attach handles, maintenance, and a short quiz about wood species.</div>\n<div><br>The material used for the class: dark walnut, redwood, poplar, aspen, maple, mahogany, white oak, and possibly cedar and hickory.</div>\n<div>&nbsp;</div>\n<div>Specs for butcher block: roughly 12\" by 22 \"and roughly 1 1/4 thickness.</div>\n<div>&nbsp;</div>\n<div>Those new to woodworking or looking for a refresher are welcome. This is a project-based class and does not qualify as a wood shop safety checkout for members. Those wishing to use the wood shop independently without prior skills will need to sign up for a Wood Shop 101 before becoming a member.&nbsp;</div>\n<div>&nbsp;</div>\n<div>Maximum 5 Students.&nbsp;</div>\n<div>Appropriate for students 12 and over.&nbsp;All youth under the age of 16 must be chaperoned by an adult also taking the class. <br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</div>\n<div>&nbsp;</div>\n<div>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</div>\n<div>&nbsp;</div>\n<div>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</div>",
-   "classGroupId": "csch_113QRWkf6Krz16jkx8",
-   "capacity": 5,
-   "numberRegistered": 4,
-   "availableOnlineBookings": 1,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
-   "classServiceId": "csvc_113QRWkf6Krz16j5zq",
-   "startDateTime": "2026-12-12T01:30:00.0000000Z",
-   "duration": 180,
-   "endDateTime": "2026-12-12T04:30:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFa3E",
-     "displayLabel": "ALIN LUCHIAN"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    }
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-09T08:00:00Z",
-   "bookingWindowEnd": "2026-12-12T01:30:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Enrollment",
    "pickASpotEnabled": false,
    "room": null,
    "roomLayout": null,
@@ -712,61 +608,9 @@
    "restrictedToMemberships": []
   },
   {
-   "id": "cinst_113QRWkf6Krz16t6JH",
-   "name": "Butcher Blocks for Beginners- $115 all materials included-2 sessions ",
-   "description": "<div><strong>Butcher Blocks for Beginners&nbsp;</strong>$115 all materials included</div>\n<div>2 sessions</div>\n<div>&nbsp;</div>\n<div>This two-day class will walk you through all the steps in making a beautiful butcher block cutting board.&nbsp;</div>\n<div>&nbsp;</div>\n<div>This class will provide an introduction to the Wood Shop using the Butcher Block cutting board as a project.</div>\n<div>&nbsp;</div>\n<div>The course will cover the different types of wood you can use and address the difference and between domestic and exotic, light and dark wood species.</div>\n<div>&nbsp;</div>\n<div>You will be instructed on how to prepare your wood, including the cutting, milling, and attachment.</div>\n<div>&nbsp;</div>\n<div>The 2nd class will be focused on finishing: planner action, orbit sander, mineral oil, cleaning, how to attach handles, maintenance, and a short quiz about wood species.</div>\n<div><br>The material used for the class: dark walnut, redwood, poplar, aspen, maple, mahogany, white oak, and possibly cedar and hickory.</div>\n<div>&nbsp;</div>\n<div>Specs for butcher block: roughly 12\" by 22 \"and roughly 1 1/4 thickness.</div>\n<div>&nbsp;</div>\n<div>Those new to woodworking or looking for a refresher are welcome. This is a project-based class and does not qualify as a wood shop safety checkout for members. Those wishing to use the wood shop independently without prior skills will need to sign up for a Wood Shop 101 before becoming a member.&nbsp;</div>\n<div>&nbsp;</div>\n<div>Maximum 5 Students.&nbsp;</div>\n<div>Appropriate for students 12 and over.&nbsp;All youth under the age of 16 must be chaperoned by an adult also taking the class. <br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</div>\n<div>&nbsp;</div>\n<div>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</div>\n<div>&nbsp;</div>\n<div>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</div>",
-   "classGroupId": "csch_113QRWkf6Krz16jkx8",
-   "capacity": 5,
-   "numberRegistered": 4,
-   "availableOnlineBookings": 1,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
-   "classServiceId": "csvc_113QRWkf6Krz16j5zq",
-   "startDateTime": "2026-12-13T01:30:00.0000000Z",
-   "duration": 180,
-   "endDateTime": "2026-12-13T04:30:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFa3E",
-     "displayLabel": "ALIN LUCHIAN"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    }
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-09T08:00:00Z",
-   "bookingWindowEnd": "2026-12-13T01:30:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Enrollment",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": []
-  },
-  {
    "id": "cinst_113QRWkf6Krz16t4JK",
    "name": "Wood Shop 101 - 2 Days - $145",
-   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div>2 Days - 3.5 hours each</div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p>This course counts as a safety checkout to use these tools as a member.</p>\n<p>You will also learn how to:</p>\n<p>-Practice strategies for safe making<br>-Be a steward of the woodshop<br>-Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects<br>-Identity appropriate woodshop tools for different needs (prep, dimensioning)<br>-Summarize and use the design process to create a basic project<br>-Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project<br>-Fasten or connect multiple pieces of wood<br>-Clean up thoroughly after using the woodshop</p>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;<br>Maximum 4 students.</p>\n<p>No previous woodworking skills are necessary.<br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jkVg",
    "capacity": 4,
    "numberRegistered": 4,
@@ -818,7 +662,7 @@
   {
    "id": "cinst_113QRWkf6Krz16t4KL",
    "name": "Wood Shop 101 - 2 Days - $145",
-   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div>2 Days - 3.5 hours each</div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p>This course counts as a safety checkout to use these tools as a member.</p>\n<p>You will also learn how to:</p>\n<p>-Practice strategies for safe making<br>-Be a steward of the woodshop<br>-Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects<br>-Identity appropriate woodshop tools for different needs (prep, dimensioning)<br>-Summarize and use the design process to create a basic project<br>-Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project<br>-Fasten or connect multiple pieces of wood<br>-Clean up thoroughly after using the woodshop</p>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;<br>Maximum 4 students.</p>\n<p>No previous woodworking skills are necessary.<br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jkVg",
    "capacity": 4,
    "numberRegistered": 4,
@@ -1185,8 +1029,8 @@
    "description": "<div>Learn how to make your own wooden bottle opener in this beginner-friendly woodworking class!</div>\n<p>You'll practice basic woodworking skills as you shape, sand, and finish your own bottle opener to take home. A fun, practical project that's perfect for gifting or keeping for yourself!</p>\n<p><em>5 students maximum.</em></p>\n<p><em>Ages 12 and over. Students 15 and under must be accompanied by an adult also taking the class.</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p>\n<p>Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n<p><em><br></em></p>",
    "classGroupId": "csch_113QRWkf6Krz16jkmx",
    "capacity": 5,
-   "numberRegistered": 5,
-   "availableOnlineBookings": 0,
+   "numberRegistered": 4,
+   "availableOnlineBookings": 1,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4um",
    "classServiceId": "csvc_113QRWkf6Krz16jDGz",
    "startDateTime": "2026-12-16T17:00:00.0000000Z",
@@ -1212,8 +1056,8 @@
      }
     }
    },
-   "bookable": false,
-   "waitlistable": true,
+   "bookable": true,
+   "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
    "bookingWindowStart": "2026-12-09T08:00:00Z",
@@ -2371,6 +2215,110 @@
    "restrictedToMemberships": []
   },
   {
+   "id": "cinst_113QRWkf6Krz16t6cb",
+   "name": "Wood Shop 101 - 2 Days - $145",
+   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jm9K",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
+   "classServiceId": "csvc_113QRWkf6Krz16j8vi",
+   "startDateTime": "2027-01-11T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-11T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFaCP",
+     "displayLabel": "Brent Ferrera"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-09T08:00:00Z",
+   "bookingWindowEnd": "2027-01-11T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": []
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16t6dc",
+   "name": "Wood Shop 101 - 2 Days - $145",
+   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jm9K",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
+   "classServiceId": "csvc_113QRWkf6Krz16j8vi",
+   "startDateTime": "2027-01-12T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-12T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFaCP",
+     "displayLabel": "Brent Ferrera"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-09T08:00:00Z",
+   "bookingWindowEnd": "2027-01-12T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": []
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t4ef",
    "name": "Textiles Open Studio - Members Only",
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
@@ -3047,6 +2995,110 @@
    "restrictedToMemberships": []
   },
   {
+   "id": "cinst_113QRWkf6Krz16t6ih",
+   "name": "Wood Shop 102:  Make a Picture Frame - 2 Days - $145",
+   "description": "<div><strong>Wood Shop 102: Make a Picture Frame</strong></div>\n<div><strong>2 Days - $145</strong></div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Wood Shop 101 or previous wood shop experience</strong></div>\n<div>&nbsp;</div>\n<div>The broad goal for this 2-day course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot intermediate woodshop projects.</div>\n<div>&nbsp;</div>\n<div>The course includes the fundamental woodshop machines: Planer, Jointer, Router, and Drum Sander. Students will get hands-on experience with these woodshop tools and machines, and learn how to make a picture frame by the end of the workshop.</div>\n<div>&nbsp;</div>\n<div><strong>This course counts as a safety checkout for members.</strong></div>\n<p>At the end of the course, students will be able to:</p>\n<ul>\n<li>Learn, have fun, and safely create projects in the woodshop, while also managing expectations</li>\n<li>Square a rough sawn or reclaimed piece of wood with the joiner and planer</li>\n<li>Set up and use a router to finish an edge</li>\n<li>Use a jig on the table saw to create a specialized cut (Wood insert - 45-degree jig on table saw)</li>\n<li>Use the biscuit joiner to add strength to a wood joint</li>\n<li>Create finer finish miter joints</li>\n<li>Select and apply finishes to woods (Teak or linseed oil)</li>\n<li>Use appropriate tools of the Wood Shop to prepare, clean, and dimension wood to create a picture frame (potentially with reclaimed wood)</li>\n<li>Be a steward of the Wood Shop</li>\n<li>Clean up thoroughly after using the Wood Shop</li>\n</ul>\n<div>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.</div>\n<div>&nbsp;</div>\n<div>Maximum 4 students.</div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Woodshop 101 or intermediate woodworking skills.</strong></div>\n<div><strong><br></strong></div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmCN",
+   "capacity": 4,
+   "numberRegistered": 1,
+   "availableOnlineBookings": 3,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
+   "classServiceId": "csvc_113QRWkf6Krz16j92p",
+   "startDateTime": "2027-01-25T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-25T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFaCP",
+     "displayLabel": "Brent Ferrera"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-09T08:00:00Z",
+   "bookingWindowEnd": "2027-01-25T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": []
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16t6ji",
+   "name": "Wood Shop 102:  Make a Picture Frame - 2 Days - $145",
+   "description": "<div><strong>Wood Shop 102: Make a Picture Frame</strong></div>\n<div><strong>2 Days - $145</strong></div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Wood Shop 101 or previous wood shop experience</strong></div>\n<div>&nbsp;</div>\n<div>The broad goal for this 2-day course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot intermediate woodshop projects.</div>\n<div>&nbsp;</div>\n<div>The course includes the fundamental woodshop machines: Planer, Jointer, Router, and Drum Sander. Students will get hands-on experience with these woodshop tools and machines, and learn how to make a picture frame by the end of the workshop.</div>\n<div>&nbsp;</div>\n<div><strong>This course counts as a safety checkout for members.</strong></div>\n<p>At the end of the course, students will be able to:</p>\n<ul>\n<li>Learn, have fun, and safely create projects in the woodshop, while also managing expectations</li>\n<li>Square a rough sawn or reclaimed piece of wood with the joiner and planer</li>\n<li>Set up and use a router to finish an edge</li>\n<li>Use a jig on the table saw to create a specialized cut (Wood insert - 45-degree jig on table saw)</li>\n<li>Use the biscuit joiner to add strength to a wood joint</li>\n<li>Create finer finish miter joints</li>\n<li>Select and apply finishes to woods (Teak or linseed oil)</li>\n<li>Use appropriate tools of the Wood Shop to prepare, clean, and dimension wood to create a picture frame (potentially with reclaimed wood)</li>\n<li>Be a steward of the Wood Shop</li>\n<li>Clean up thoroughly after using the Wood Shop</li>\n</ul>\n<div>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.</div>\n<div>&nbsp;</div>\n<div>Maximum 4 students.</div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Woodshop 101 or intermediate woodworking skills.</strong></div>\n<div><strong><br></strong></div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmCN",
+   "capacity": 4,
+   "numberRegistered": 1,
+   "availableOnlineBookings": 3,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
+   "classServiceId": "csvc_113QRWkf6Krz16j92p",
+   "startDateTime": "2027-01-26T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-26T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFaCP",
+     "displayLabel": "Brent Ferrera"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-09T08:00:00Z",
+   "bookingWindowEnd": "2027-01-26T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": []
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t4gh",
    "name": "Textiles Open Studio - Members Only",
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
@@ -3671,6 +3723,110 @@
    "restrictedToMemberships": []
   },
   {
+   "id": "cinst_113QRWkf6Krz16t6ed",
+   "name": "Wood Shop 101 - 2 Days - $145",
+   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmAL",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
+   "classServiceId": "csvc_113QRWkf6Krz16j8vi",
+   "startDateTime": "2027-02-08T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-02-08T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFaCP",
+     "displayLabel": "Brent Ferrera"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-09T08:00:00Z",
+   "bookingWindowEnd": "2027-02-08T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": []
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16t6fe",
+   "name": "Wood Shop 101 - 2 Days - $145",
+   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmAL",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
+   "classServiceId": "csvc_113QRWkf6Krz16j8vi",
+   "startDateTime": "2027-02-09T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-02-09T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFaCP",
+     "displayLabel": "Brent Ferrera"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-09T08:00:00Z",
+   "bookingWindowEnd": "2027-02-09T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": []
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t4ij",
    "name": "Textiles Open Studio - Members Only",
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
@@ -4191,6 +4347,58 @@
    "restrictedToMemberships": []
   },
   {
+   "id": "cinst_113QRWkf6Krz16t6kj",
+   "name": "Wood Shop 102:  Make a Picture Frame - 2 Days - $145",
+   "description": "<div><strong>Wood Shop 102: Make a Picture Frame</strong></div>\n<div><strong>2 Days - $145</strong></div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Wood Shop 101 or previous wood shop experience</strong></div>\n<div>&nbsp;</div>\n<div>The broad goal for this 2-day course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot intermediate woodshop projects.</div>\n<div>&nbsp;</div>\n<div>The course includes the fundamental woodshop machines: Planer, Jointer, Router, and Drum Sander. Students will get hands-on experience with these woodshop tools and machines, and learn how to make a picture frame by the end of the workshop.</div>\n<div>&nbsp;</div>\n<div><strong>This course counts as a safety checkout for members.</strong></div>\n<p>At the end of the course, students will be able to:</p>\n<ul>\n<li>Learn, have fun, and safely create projects in the woodshop, while also managing expectations</li>\n<li>Square a rough sawn or reclaimed piece of wood with the joiner and planer</li>\n<li>Set up and use a router to finish an edge</li>\n<li>Use a jig on the table saw to create a specialized cut (Wood insert - 45-degree jig on table saw)</li>\n<li>Use the biscuit joiner to add strength to a wood joint</li>\n<li>Create finer finish miter joints</li>\n<li>Select and apply finishes to woods (Teak or linseed oil)</li>\n<li>Use appropriate tools of the Wood Shop to prepare, clean, and dimension wood to create a picture frame (potentially with reclaimed wood)</li>\n<li>Be a steward of the Wood Shop</li>\n<li>Clean up thoroughly after using the Wood Shop</li>\n</ul>\n<div>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.</div>\n<div>&nbsp;</div>\n<div>Maximum 4 students.</div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Woodshop 101 or intermediate woodworking skills.</strong></div>\n<div><strong><br></strong></div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmDP",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
+   "classServiceId": "csvc_113QRWkf6Krz16j92p",
+   "startDateTime": "2027-02-22T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-02-22T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFaCP",
+     "displayLabel": "Brent Ferrera"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-09T08:00:00Z",
+   "bookingWindowEnd": "2027-02-22T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": []
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t6RQ",
    "name": "Metal Shop 101 - 2 Days -$145",
    "description": "<div><strong>Metal Shop 101</strong></div>\n<div>2 days, 3 hours each - $145</div>\n<div><br>In this two-day class, students will learn proper shop safety, use, and consumable changes of the \"basic\" metal shop tooling. These tools include the Drill Press, Horizontal Band Saw, Belt and Disc Sander, Bench Grinder, and common hand tools.<br><br>A small project will be completed on the 2nd day to utilize the Metal Shop tooling.<br><br>This class does not count as a safety checkout to use the tools covered in class. Students will need to schedule a safety checkout after completing the class so they can begin using the metal shop as an active Roundhouse Member.</div>\n<div>\n<p>Ages 12 and over. Students 15 and under must be accompanied by adult also taking the class.</p>\n<p>Maximum 4 students.</p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
@@ -4207,6 +4415,58 @@
     {
      "id": "sspec_113QRWkf6Krz9wFcSb",
      "displayLabel": "Kian Berreman"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-09T08:00:00Z",
+   "bookingWindowEnd": "2027-02-23T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": []
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16t6mk",
+   "name": "Wood Shop 102:  Make a Picture Frame - 2 Days - $145",
+   "description": "<div><strong>Wood Shop 102: Make a Picture Frame</strong></div>\n<div><strong>2 Days - $145</strong></div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Wood Shop 101 or previous wood shop experience</strong></div>\n<div>&nbsp;</div>\n<div>The broad goal for this 2-day course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot intermediate woodshop projects.</div>\n<div>&nbsp;</div>\n<div>The course includes the fundamental woodshop machines: Planer, Jointer, Router, and Drum Sander. Students will get hands-on experience with these woodshop tools and machines, and learn how to make a picture frame by the end of the workshop.</div>\n<div>&nbsp;</div>\n<div><strong>This course counts as a safety checkout for members.</strong></div>\n<p>At the end of the course, students will be able to:</p>\n<ul>\n<li>Learn, have fun, and safely create projects in the woodshop, while also managing expectations</li>\n<li>Square a rough sawn or reclaimed piece of wood with the joiner and planer</li>\n<li>Set up and use a router to finish an edge</li>\n<li>Use a jig on the table saw to create a specialized cut (Wood insert - 45-degree jig on table saw)</li>\n<li>Use the biscuit joiner to add strength to a wood joint</li>\n<li>Create finer finish miter joints</li>\n<li>Select and apply finishes to woods (Teak or linseed oil)</li>\n<li>Use appropriate tools of the Wood Shop to prepare, clean, and dimension wood to create a picture frame (potentially with reclaimed wood)</li>\n<li>Be a steward of the Wood Shop</li>\n<li>Clean up thoroughly after using the Wood Shop</li>\n</ul>\n<div>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.</div>\n<div>&nbsp;</div>\n<div>Maximum 4 students.</div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Woodshop 101 or intermediate woodworking skills.</strong></div>\n<div><strong><br></strong></div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmDP",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
+   "classServiceId": "csvc_113QRWkf6Krz16j92p",
+   "startDateTime": "2027-02-23T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-02-23T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFaCP",
+     "displayLabel": "Brent Ferrera"
     }
    ],
    "location": {
@@ -4753,6 +5013,110 @@
    "earlyAccessUpToDays": null,
    "earlyAccessMembershipIds": [],
    "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": []
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16t6gf",
+   "name": "Wood Shop 101 - 2 Days - $145",
+   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmBM",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
+   "classServiceId": "csvc_113QRWkf6Krz16j8vi",
+   "startDateTime": "2027-03-08T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-03-08T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFaCP",
+     "displayLabel": "Brent Ferrera"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-09T08:00:00Z",
+   "bookingWindowEnd": "2027-03-08T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": []
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16t6hg",
+   "name": "Wood Shop 101 - 2 Days - $145",
+   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmBM",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
+   "classServiceId": "csvc_113QRWkf6Krz16j8vi",
+   "startDateTime": "2027-03-09T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-03-09T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFaCP",
+     "displayLabel": "Brent Ferrera"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-09T08:00:00Z",
+   "bookingWindowEnd": "2027-03-09T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
    "pickASpotEnabled": false,
    "room": null,
    "roomLayout": null,

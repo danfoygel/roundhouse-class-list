@@ -992,5 +992,29 @@
   "name": "Wood Shop 101",
   "start": "2027-03-09T01:30:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-12-12T09:32:32Z",
+  "type": "capacity_changed",
+  "class_id": "cinst_113QRWkf6Krz16t4LM",
+  "name": "Intro to Gas Tungsten Arc Welding - Tig",
+  "start": "2026-12-15T17:00:00Z",
+  "kind": "c",
+  "detail": {
+   "was_capacity": 4,
+   "capacity": 5
+  }
+ },
+ {
+  "at": "2026-12-12T09:32:32Z",
+  "type": "capacity_changed",
+  "class_id": "cinst_113QRWkf6Krz16t4MN",
+  "name": "Intro to Gas Tungsten Arc Welding - Tig",
+  "start": "2026-12-16T17:00:00Z",
+  "kind": "c",
+  "detail": {
+   "was_capacity": 4,
+   "capacity": 5
+  }
  }
 ]

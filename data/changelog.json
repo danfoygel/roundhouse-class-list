@@ -1016,5 +1016,13 @@
    "was_capacity": 4,
    "capacity": 5
   }
+ },
+ {
+  "at": "2026-12-13T04:24:13Z",
+  "type": "fully_booked",
+  "class_id": "cinst_113QRWkf6Krz16syCJ",
+  "name": "Metal Shop Mentor Hours",
+  "start": "2026-12-15T22:00:00Z",
+  "kind": "m"
  }
 ]

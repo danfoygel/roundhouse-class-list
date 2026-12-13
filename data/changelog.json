@@ -1024,5 +1024,77 @@
   "name": "Metal Shop Mentor Hours",
   "start": "2026-12-15T22:00:00Z",
   "kind": "m"
+ },
+ {
+  "at": "2026-12-13T21:31:59Z",
+  "type": "cancelled",
+  "class_id": "cinst_113QRWkf6Krz16t654",
+  "name": "Learn to Handsew: Holiday Garland",
+  "start": "2026-12-15T01:00:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-13T21:31:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6ts",
+  "name": "Sewing 101 - Practical Sewing Fundamentals",
+  "start": "2027-01-12T17:00:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-13T21:31:59Z",
+  "type": "removed",
+  "class_id": "cinst_113QRWkf6Krz16t6NM",
+  "name": "Metal Shop 101",
+  "start": "2027-01-18T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-13T21:31:59Z",
+  "type": "removed",
+  "class_id": "cinst_113QRWkf6Krz16t6PN",
+  "name": "Metal Shop 101",
+  "start": "2027-01-19T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-13T21:31:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6ut",
+  "name": "Sewing 101 - Practical Sewing Fundamentals",
+  "start": "2027-01-19T17:00:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-13T21:31:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6xw",
+  "name": "Metal Shop 101",
+  "start": "2027-01-25T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-13T21:31:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6yx",
+  "name": "Metal Shop 101",
+  "start": "2027-01-26T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-13T21:31:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6rq",
+  "name": "Sewing 101 - Practical Sewing Fundamentals",
+  "start": "2027-02-16T17:00:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-13T21:31:59Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t6sr",
+  "name": "Sewing 101 - Practical Sewing Fundamentals",
+  "start": "2027-02-23T17:00:00Z",
+  "kind": "c"
  }
 ]

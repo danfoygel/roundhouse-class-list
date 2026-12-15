@@ -1,26 +1,26 @@
 {
  "meta": {
-  "fetched_at": "2026-12-14T14:00:30Z",
+  "fetched_at": "2026-12-15T13:54:50Z",
   "widget_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/d2308654707/schedule",
   "timezone": "America/Los_Angeles",
-  "first_day": "2026-12-14",
+  "first_day": "2026-12-15",
   "days": 90,
   "windows": [
    [
-    "2026-12-14T08:00:00.000Z",
-    "2027-01-11T07:59:59.999Z"
+    "2026-12-15T08:00:00.000Z",
+    "2027-01-12T07:59:59.999Z"
    ],
    [
-    "2027-01-11T08:00:00.000Z",
-    "2027-02-08T07:59:59.999Z"
+    "2027-01-12T08:00:00.000Z",
+    "2027-02-09T07:59:59.999Z"
    ],
    [
-    "2027-02-08T08:00:00.000Z",
-    "2027-03-08T07:59:59.999Z"
+    "2027-02-09T08:00:00.000Z",
+    "2027-03-09T07:59:59.999Z"
    ],
    [
-    "2027-03-08T08:00:00.000Z",
-    "2027-03-14T07:59:59.999Z"
+    "2027-03-09T08:00:00.000Z",
+    "2027-03-15T06:59:59.999Z"
    ]
   ]
  },
@@ -504,105 +504,6 @@
  ],
  "classes": [
   {
-   "id": "cinst_113QRWkf6Krz16t4KL",
-   "name": "Wood Shop 101 - 2 Days - $145",
-   "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
-   "classGroupId": "csch_113QRWkf6Krz16jkVg",
-   "capacity": 4,
-   "numberRegistered": 4,
-   "availableOnlineBookings": 0,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
-   "classServiceId": "csvc_113QRWkf6Krz16j8vi",
-   "startDateTime": "2026-12-15T01:00:00.0000000Z",
-   "duration": 210,
-   "endDateTime": "2026-12-15T04:30:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFaCP",
-     "displayLabel": "Brent Ferrera"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    }
-   },
-   "bookable": false,
-   "waitlistable": true,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
-   "bookingWindowEnd": "2026-12-15T01:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Enrollment",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": []
-  },
-  {
-   "id": "cinst_113QRWkf6Krz16t654",
-   "name": "Learn to Handsew: Holiday Garland - 1 Day - $65",
-   "description": "<div><strong>Learn to Hands</strong><strong>ew: Holiday Garland</strong></div>\n<div>1 Day, 3 hours - $65<br>\n<p>Get creative this holiday season and learn to hand-sew your own festive garland!</p>\n<p>In this beginner-friendly class, you'll learn basic hand-sewing techniques as you cut, stitch, and assemble decorative shapes to create a unique holiday garland. Take home a handmade decoration to hang in your home or give as a gift!</p>\n<p>All materials are provided, but you are welcome to bring your own. Beginner, Intermediate.</p>\n<p><em>12 - Adult. Students under 15 must be accompanied by an adult.</em></p>\n<p><em>Maximum 6 students.</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p>\n<p>Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
-   "classGroupId": "csch_113QRWkf6Krz16jkq1",
-   "capacity": 6,
-   "numberRegistered": 0,
-   "availableOnlineBookings": 6,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j41t",
-   "classServiceId": "csvc_113QRWkf6Krz16jDJ1",
-   "startDateTime": "2026-12-15T01:00:00.0000000Z",
-   "duration": 180,
-   "endDateTime": "2026-12-15T04:00:00.0000000Z",
-   "staff": null,
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    }
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": true,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
-   "bookingWindowEnd": "2026-12-15T01:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": []
-  },
-  {
    "id": "cinst_113QRWkf6Krz16t4LM",
    "name": "Intro to Gas Tungsten Arc Welding (TIG) - 2 Days -$145",
    "description": "<p style=\"text-align: left\"><strong>Intro to Gas Tungsten Arc Welding (TIG)</strong><br><strong>2 Days -$145</strong>&nbsp;</p><p style=\"text-align: left\">You MUST have prior welding experience or have taken the Intro to MIG welding class. The TIG welding class will assume knowledge of the fundamentals of arc welding, electricity, and metallurgy. TIG Welding materials are costly and must be supplied by members if using them outside of class.</p><p style=\"text-align: left\">This two-day class is an introduction to the fundamentals of TIG welding.</p><p style=\"text-align: left\">Welding is a skill that requires hours of practice. You will not be a proficient welder with this class alone. The goal will be to provide enough knowledge to allow and encourage independent learning and practice. This will include a basic understanding of the TIG welding machine and equipment, safety issues, and techniques in welding aluminum and steel as well as TIG braze welding.</p><p style=\"text-align: left\">Ages 16 and over.</p><p style=\"text-align: left\">6 students max</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\"><br>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p><p style=\"text-align: left\">Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org.</p>",
@@ -639,7 +540,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-15T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -652,7 +553,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t621",
@@ -691,7 +600,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-15T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -704,7 +613,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4ab",
@@ -712,8 +629,8 @@
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
    "classGroupId": "csch_113QRWkf6Krz16jkbn",
    "capacity": 2,
-   "numberRegistered": 1,
-   "availableOnlineBookings": 1,
+   "numberRegistered": 2,
+   "availableOnlineBookings": 0,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4E6",
    "classServiceId": "csvc_113QRWkf6Krz16jBN7",
    "startDateTime": "2026-12-15T20:00:00.0000000Z",
@@ -739,11 +656,11 @@
      }
     }
    },
-   "bookable": true,
-   "waitlistable": false,
+   "bookable": false,
+   "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-15T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -756,7 +673,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syCJ",
@@ -795,7 +720,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-15T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -808,7 +733,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4MN",
@@ -847,7 +780,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-16T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -860,7 +793,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t5zz",
@@ -899,7 +840,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-16T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -912,7 +853,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t687",
@@ -951,7 +900,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-16T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -964,7 +913,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16spq5",
@@ -1003,7 +960,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-18T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1016,7 +973,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t478",
@@ -1055,7 +1020,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-19T01:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1068,7 +1033,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sKwg",
@@ -1107,7 +1080,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-19T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1120,7 +1093,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6BA",
@@ -1159,7 +1140,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-21T01:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1172,7 +1153,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6KJ",
@@ -1211,7 +1200,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-21T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1224,7 +1213,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6LK",
@@ -1263,7 +1260,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-22T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1276,7 +1273,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4bc",
@@ -1315,7 +1320,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-22T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1328,7 +1333,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syDK",
@@ -1367,7 +1380,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-22T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1380,7 +1393,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t5YY",
@@ -1419,7 +1440,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-24T01:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1432,7 +1453,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4cd",
@@ -1471,7 +1500,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-29T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1484,7 +1513,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syEL",
@@ -1518,7 +1555,7 @@
    "waitlistable": false,
    "cancelled": true,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2026-12-29T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1531,7 +1568,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sKyi",
@@ -1570,7 +1615,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-02T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1583,7 +1628,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4de",
@@ -1622,7 +1675,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-05T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1635,7 +1688,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syFM",
@@ -1674,7 +1735,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-05T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1687,7 +1748,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6GF",
@@ -1726,7 +1795,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-06T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1739,7 +1808,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t5aa",
@@ -1778,7 +1855,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-07T01:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1791,7 +1868,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16spt8",
@@ -1830,7 +1915,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-08T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1843,7 +1928,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6ED",
@@ -1882,7 +1975,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-09T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1895,7 +1988,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sKzj",
@@ -1934,7 +2035,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-09T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1947,7 +2048,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6FE",
@@ -1986,7 +2095,7 @@
    "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-10T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -1999,7 +2108,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6ML",
@@ -2038,7 +2155,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-11T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2051,7 +2168,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6cb",
@@ -2059,8 +2184,8 @@
    "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jm9K",
    "capacity": 4,
-   "numberRegistered": 2,
-   "availableOnlineBookings": 2,
+   "numberRegistered": 4,
+   "availableOnlineBookings": 0,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
    "classServiceId": "csvc_113QRWkf6Krz16j8vi",
    "startDateTime": "2027-01-11T01:30:00.0000000Z",
@@ -2086,11 +2211,11 @@
      }
     }
    },
-   "bookable": true,
-   "waitlistable": false,
+   "bookable": false,
+   "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-11T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2103,7 +2228,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6dc",
@@ -2111,8 +2244,8 @@
    "description": "<div><strong>Wood Shop 101&nbsp;$145</strong></div>\n<div><strong>2 Days - 3.5 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Wood Shop 101 is designed to help you cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic woodshop projects.</div>\n<div><br>You are not expected to have any prior woodshop experience and the information should be a helpful refresher for anyone looking to get back into the woodshop. This course is designed to give you hands-on experience with the woodshop power tools and machines and work on a project.&nbsp;\n<p>During the 2nd session of this course, you will demonstrate all that you have learned by creating a wood carry tote that can be used for beverages, gardening, etc.</p>\n<p>During this 2-session course, you will learn how to use the following tools:</p>\n<ul>\n<li>Sawstop Table Saw</li>\n<li>Miter Saw</li>\n<li>Bandsaw</li>\n<li>Basic hand tools</li>\n<li>Belt / Disc Sander — Orbital sander (optional)</li>\n<li>Drill Press</li>\n</ul>\n<p><strong>This course counts as a safety checkout to use these tools as a member.</strong></p>\n<p>You will also learn how to:</p>\n<ul>\n<li>Practice strategies for safe making</li>\n<li>Be a steward of the woodshop</li>\n<li>Identify basic characteristics of wood (hardness, grain, cost, etc.) and their use in different projects</li>\n<li>Identity appropriate woodshop tools for different needs (prep, dimensioning)</li>\n<li>Summarize and use the design process to create a basic project</li>\n<li>Use appropriate tools of the woodshop to prepare, clean, and dimension wood for a project</li>\n<li>Fasten or connect multiple pieces of wood</li>\n<li>Clean up thoroughly after using the woodshop</li>\n</ul>\n<p>Two sessions, 7 hours of instruction.</p>\n<p>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.&nbsp;</p>\n<p>Maximum 4 students.</p>\n<p><strong>No previous woodworking skills are necessary.</strong><br><br>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jm9K",
    "capacity": 4,
-   "numberRegistered": 2,
-   "availableOnlineBookings": 2,
+   "numberRegistered": 4,
+   "availableOnlineBookings": 0,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
    "classServiceId": "csvc_113QRWkf6Krz16j8vi",
    "startDateTime": "2027-01-12T01:30:00.0000000Z",
@@ -2138,11 +2271,11 @@
      }
     }
    },
-   "bookable": true,
-   "waitlistable": false,
+   "bookable": false,
+   "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-12T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2155,7 +2288,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6ts",
@@ -2194,7 +2335,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-12T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2207,7 +2348,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4ef",
@@ -2246,7 +2395,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-12T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2259,7 +2408,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syGN",
@@ -2298,7 +2455,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-12T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2311,7 +2468,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16spu9",
@@ -2350,7 +2515,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-15T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2363,7 +2528,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sL1k",
@@ -2402,7 +2575,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-16T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2415,7 +2588,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6XW",
@@ -2423,8 +2604,8 @@
    "description": "<div><strong>Learn to Watercolor: Snow - $85</strong></div>\n<div><strong>2 Days, 3 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Join seasoned artist, Troy Corliss,&nbsp;and paint your winter surroundings! Snow holds many of the same characteristics found in classical still-life subjects, such as drapery, landscapes, and the human body. Yet, the sensual surfaces of snow are also ever-changing and elusive. In this course, we will examine the subtleties of light, shadow, and color as we practice simple forms seen throughout our winter landscape.</div>\n<div>\n<p>About Troy: Every creative inquiry begins with a drawing. As a student in the 1980's, Troy studied figure drawing and sculpture at U.C. Davis. Over the last 30 years, Troy’s career has focused on the creation of architecturally integrated public art, completing commission projects through a variety of municipalities across the US.</p>\n<p><em>Max students: 12</em><br><em>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult.</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jm6G",
    "capacity": 12,
-   "numberRegistered": 3,
-   "availableOnlineBookings": 9,
+   "numberRegistered": 4,
+   "availableOnlineBookings": 8,
    "sessionTypeId": "ctype_113QRWkf6Krz16j5QF",
    "classServiceId": "csvc_113QRWkf6Krz16jCbK",
    "startDateTime": "2027-01-17T01:30:00.0000000Z",
@@ -2454,7 +2635,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-17T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2467,7 +2648,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6WV",
@@ -2475,8 +2664,8 @@
    "description": "<div><strong>Learn to Watercolor: Snow - $85</strong></div>\n<div><strong>2 Days, 3 hours each</strong></div>\n<div>&nbsp;</div>\n<div>Join seasoned artist, Troy Corliss,&nbsp;and paint your winter surroundings! Snow holds many of the same characteristics found in classical still-life subjects, such as drapery, landscapes, and the human body. Yet, the sensual surfaces of snow are also ever-changing and elusive. In this course, we will examine the subtleties of light, shadow, and color as we practice simple forms seen throughout our winter landscape.</div>\n<div>\n<p>About Troy: Every creative inquiry begins with a drawing. As a student in the 1980's, Troy studied figure drawing and sculpture at U.C. Davis. Over the last 30 years, Troy’s career has focused on the creation of architecturally integrated public art, completing commission projects through a variety of municipalities across the US.</p>\n<p><em>Max students: 12</em><br><em>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult.</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jm6G",
    "capacity": 12,
-   "numberRegistered": 3,
-   "availableOnlineBookings": 9,
+   "numberRegistered": 4,
+   "availableOnlineBookings": 8,
    "sessionTypeId": "ctype_113QRWkf6Krz16j5QF",
    "classServiceId": "csvc_113QRWkf6Krz16jCbK",
    "startDateTime": "2027-01-18T01:30:00.0000000Z",
@@ -2506,7 +2695,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-18T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2519,7 +2708,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6ut",
@@ -2558,7 +2755,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-19T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2571,7 +2768,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4fg",
@@ -2610,7 +2815,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-19T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2623,7 +2828,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syHP",
@@ -2662,7 +2875,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-19T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2675,7 +2888,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t5cc",
@@ -2714,7 +2935,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-21T01:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2727,7 +2948,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16spvA",
@@ -2766,7 +2995,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-22T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2779,7 +3008,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sL2m",
@@ -2818,7 +3055,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-23T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2831,7 +3068,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6ih",
@@ -2839,8 +3084,8 @@
    "description": "<div><strong>Wood Shop 102: Make a Picture Frame</strong></div>\n<div><strong>2 Days - $145</strong></div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Wood Shop 101 or previous wood shop experience</strong></div>\n<div>&nbsp;</div>\n<div>The broad goal for this 2-day course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot intermediate woodshop projects.</div>\n<div>&nbsp;</div>\n<div>The course includes the fundamental woodshop machines: Planer, Jointer, Router, and Drum Sander. Students will get hands-on experience with these woodshop tools and machines, and learn how to make a picture frame by the end of the workshop.</div>\n<div>&nbsp;</div>\n<div><strong>This course counts as a safety checkout for members.</strong></div>\n<p>At the end of the course, students will be able to:</p>\n<ul>\n<li>Learn, have fun, and safely create projects in the woodshop, while also managing expectations</li>\n<li>Square a rough sawn or reclaimed piece of wood with the joiner and planer</li>\n<li>Set up and use a router to finish an edge</li>\n<li>Use a jig on the table saw to create a specialized cut (Wood insert - 45-degree jig on table saw)</li>\n<li>Use the biscuit joiner to add strength to a wood joint</li>\n<li>Create finer finish miter joints</li>\n<li>Select and apply finishes to woods (Teak or linseed oil)</li>\n<li>Use appropriate tools of the Wood Shop to prepare, clean, and dimension wood to create a picture frame (potentially with reclaimed wood)</li>\n<li>Be a steward of the Wood Shop</li>\n<li>Clean up thoroughly after using the Wood Shop</li>\n</ul>\n<div>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.</div>\n<div>&nbsp;</div>\n<div>Maximum 4 students.</div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Woodshop 101 or intermediate woodworking skills.</strong></div>\n<div><strong><br></strong></div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jmCN",
    "capacity": 4,
-   "numberRegistered": 1,
-   "availableOnlineBookings": 3,
+   "numberRegistered": 2,
+   "availableOnlineBookings": 2,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
    "classServiceId": "csvc_113QRWkf6Krz16j92p",
    "startDateTime": "2027-01-25T01:30:00.0000000Z",
@@ -2870,7 +3115,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-25T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2883,7 +3128,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6xw",
@@ -2922,7 +3175,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-25T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2935,7 +3188,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6ji",
@@ -2943,8 +3204,8 @@
    "description": "<div><strong>Wood Shop 102: Make a Picture Frame</strong></div>\n<div><strong>2 Days - $145</strong></div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Wood Shop 101 or previous wood shop experience</strong></div>\n<div>&nbsp;</div>\n<div>The broad goal for this 2-day course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot intermediate woodshop projects.</div>\n<div>&nbsp;</div>\n<div>The course includes the fundamental woodshop machines: Planer, Jointer, Router, and Drum Sander. Students will get hands-on experience with these woodshop tools and machines, and learn how to make a picture frame by the end of the workshop.</div>\n<div>&nbsp;</div>\n<div><strong>This course counts as a safety checkout for members.</strong></div>\n<p>At the end of the course, students will be able to:</p>\n<ul>\n<li>Learn, have fun, and safely create projects in the woodshop, while also managing expectations</li>\n<li>Square a rough sawn or reclaimed piece of wood with the joiner and planer</li>\n<li>Set up and use a router to finish an edge</li>\n<li>Use a jig on the table saw to create a specialized cut (Wood insert - 45-degree jig on table saw)</li>\n<li>Use the biscuit joiner to add strength to a wood joint</li>\n<li>Create finer finish miter joints</li>\n<li>Select and apply finishes to woods (Teak or linseed oil)</li>\n<li>Use appropriate tools of the Wood Shop to prepare, clean, and dimension wood to create a picture frame (potentially with reclaimed wood)</li>\n<li>Be a steward of the Wood Shop</li>\n<li>Clean up thoroughly after using the Wood Shop</li>\n</ul>\n<div>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.</div>\n<div>&nbsp;</div>\n<div>Maximum 4 students.</div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Woodshop 101 or intermediate woodworking skills.</strong></div>\n<div><strong><br></strong></div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jmCN",
    "capacity": 4,
-   "numberRegistered": 1,
-   "availableOnlineBookings": 3,
+   "numberRegistered": 2,
+   "availableOnlineBookings": 2,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
    "classServiceId": "csvc_113QRWkf6Krz16j92p",
    "startDateTime": "2027-01-26T01:30:00.0000000Z",
@@ -2974,7 +3235,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-26T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -2987,7 +3248,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6yx",
@@ -3026,7 +3295,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-26T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3039,7 +3308,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4gh",
@@ -3078,7 +3355,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-26T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3091,7 +3368,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syJQ",
@@ -3130,7 +3415,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-26T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3143,7 +3428,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16spwB",
@@ -3182,7 +3475,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-29T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3195,7 +3488,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6UT",
@@ -3234,7 +3535,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-30T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3247,7 +3548,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6aZ",
@@ -3286,7 +3595,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-30T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3299,7 +3608,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sL3n",
@@ -3338,7 +3655,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-30T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3351,7 +3668,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6ba",
@@ -3390,7 +3715,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-01-31T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3403,7 +3728,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4hi",
@@ -3442,7 +3775,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-02T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3455,7 +3788,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syKR",
@@ -3494,7 +3835,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-02T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3507,7 +3848,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t5ee",
@@ -3546,7 +3895,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-04T01:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3559,7 +3908,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16spxC",
@@ -3598,7 +3955,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-05T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3611,7 +3968,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sL4o",
@@ -3650,7 +4015,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-06T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3663,7 +4028,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6ed",
@@ -3702,7 +4075,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-08T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3715,7 +4088,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6fe",
@@ -3754,7 +4135,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-09T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3767,7 +4148,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4ij",
@@ -3806,7 +4195,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-09T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3819,7 +4208,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syLS",
@@ -3858,7 +4255,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-09T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3871,7 +4268,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16spyD",
@@ -3910,7 +4315,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-12T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3923,7 +4328,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sL5p",
@@ -3962,7 +4375,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-13T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -3975,7 +4388,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6rq",
@@ -4014,7 +4435,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-16T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4027,7 +4448,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4jk",
@@ -4066,7 +4495,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-16T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4079,7 +4508,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syMT",
@@ -4118,7 +4555,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-16T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4131,7 +4568,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t5gg",
@@ -4170,7 +4615,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-18T01:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4183,7 +4628,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16spzE",
@@ -4222,7 +4675,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-19T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4235,7 +4688,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sL6q",
@@ -4274,7 +4735,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-20T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4287,7 +4748,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6QP",
@@ -4326,7 +4795,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-22T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4339,7 +4808,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6kj",
@@ -4378,7 +4855,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-22T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4391,7 +4868,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6RQ",
@@ -4430,7 +4915,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-23T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4443,7 +4928,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6mk",
@@ -4482,7 +4975,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-23T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4495,7 +4988,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6sr",
@@ -4534,7 +5035,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-23T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4547,7 +5048,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4km",
@@ -4586,7 +5095,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-23T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4599,7 +5108,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syNU",
@@ -4638,7 +5155,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-23T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4651,7 +5168,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sq1F",
@@ -4690,7 +5215,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-26T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4703,7 +5228,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sL7r",
@@ -4742,7 +5275,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-02-27T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4755,7 +5288,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4mn",
@@ -4794,7 +5335,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-02T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4807,7 +5348,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syPV",
@@ -4846,7 +5395,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-02T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4859,7 +5408,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t5ii",
@@ -4898,7 +5455,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-04T01:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4911,7 +5468,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sq2G",
@@ -4950,7 +5515,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-05T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -4963,7 +5528,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6VU",
@@ -5002,7 +5575,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-06T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -5015,7 +5588,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sL8s",
@@ -5054,7 +5635,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-06T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -5067,7 +5648,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6gf",
@@ -5106,7 +5695,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-08T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -5119,7 +5708,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t6hg",
@@ -5158,7 +5755,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-09T01:30:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -5171,7 +5768,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16t4no",
@@ -5210,7 +5815,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-09T20:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -5223,7 +5828,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16syQW",
@@ -5262,7 +5875,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-09T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -5275,7 +5888,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sq3H",
@@ -5314,7 +5935,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-12T22:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -5327,7 +5948,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   },
   {
    "id": "cinst_113QRWkf6Krz16sL9t",
@@ -5366,7 +5995,7 @@
    "waitlistable": false,
    "cancelled": false,
    "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-14T08:00:00Z",
+   "bookingWindowStart": "2026-12-15T08:00:00Z",
    "bookingWindowEnd": "2027-03-13T21:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
@@ -5379,7 +6008,15 @@
    "roomName": null,
    "themeName": null,
    "isTbd": false,
-   "restrictedToMemberships": []
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
   }
  ]
 }

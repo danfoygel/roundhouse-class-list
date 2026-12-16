@@ -1096,5 +1096,21 @@
   "name": "Sewing 101 - Practical Sewing Fundamentals",
   "start": "2027-02-23T17:00:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-12-16T08:32:02Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t72_",
+  "name": "Learn to Sew: Hem your Pants",
+  "start": "2027-01-12T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-16T08:32:02Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t71z",
+  "name": "Crochet 102: Make a Beanie",
+  "start": "2027-02-02T17:00:00Z",
+  "kind": "c"
  }
 ]

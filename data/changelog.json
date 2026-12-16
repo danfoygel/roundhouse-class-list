@@ -1112,5 +1112,13 @@
   "name": "Crochet 102: Make a Beanie",
   "start": "2027-02-02T17:00:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-12-16T21:02:47Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t731",
+  "name": "Crochet 101: Make a Pot Holder",
+  "start": "2027-01-14T01:00:00Z",
+  "kind": "c"
  }
 ]

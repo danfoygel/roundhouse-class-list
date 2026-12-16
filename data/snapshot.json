@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-16T08:32:02Z",
+  "fetched_at": "2026-12-16T21:02:47Z",
   "widget_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/d2308654707/schedule",
   "timezone": "America/Los_Angeles",
   "first_day": "2026-12-16",
@@ -504,192 +504,12 @@
  ],
  "classes": [
   {
-   "id": "cinst_113QRWkf6Krz16t4MN",
-   "name": "Intro to Gas Tungsten Arc Welding (TIG) - 2 Days -$145",
-   "description": "<p style=\"text-align: left\"><strong>Intro to Gas Tungsten Arc Welding (TIG)</strong><br><strong>2 Days -$145</strong>&nbsp;</p><p style=\"text-align: left\">You MUST have prior welding experience or have taken the Intro to MIG welding class. The TIG welding class will assume knowledge of the fundamentals of arc welding, electricity, and metallurgy. TIG Welding materials are costly and must be supplied by members if using them outside of class.</p><p style=\"text-align: left\">This two-day class is an introduction to the fundamentals of TIG welding.</p><p style=\"text-align: left\">Welding is a skill that requires hours of practice. You will not be a proficient welder with this class alone. The goal will be to provide enough knowledge to allow and encourage independent learning and practice. This will include a basic understanding of the TIG welding machine and equipment, safety issues, and techniques in welding aluminum and steel as well as TIG braze welding.</p><p style=\"text-align: left\">Ages 16 and over.</p><p style=\"text-align: left\">6 students max</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\"><br>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p><p style=\"text-align: left\">Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org.</p>",
-   "classGroupId": "csch_113QRWkf6Krz16jkWh",
-   "capacity": 5,
-   "numberRegistered": 5,
-   "availableOnlineBookings": 0,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j4TK",
-   "classServiceId": "csvc_113QRWkf6Krz16j9nZ",
-   "startDateTime": "2026-12-16T17:00:00.0000000Z",
-   "duration": 180,
-   "endDateTime": "2026-12-16T20:00:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFajv",
-     "displayLabel": "Todd Zaayer"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    }
-   },
-   "bookable": false,
-   "waitlistable": true,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-16T08:00:00Z",
-   "bookingWindowEnd": "2026-12-16T17:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Enrollment",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": [],
-   "classInfo": {
-    "levelName": null,
-    "prerequisiteNote": null,
-    "clientTypes": null,
-    "age": null,
-    "isSubstitute": false
-   },
-   "startingPrice": null
-  },
-  {
-   "id": "cinst_113QRWkf6Krz16t5zz",
-   "name": "Wood Shop: Make a Bottle Opener - 1 Day - $65",
-   "description": "<div>Learn how to make your own wooden bottle opener in this beginner-friendly woodworking class!</div>\n<p>You'll practice basic woodworking skills as you shape, sand, and finish your own bottle opener to take home. A fun, practical project that's perfect for gifting or keeping for yourself!</p>\n<p><em>5 students maximum.</em></p>\n<p><em>Ages 12 and over. Students 15 and under must be accompanied by an adult also taking the class.</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p>\n<p>Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n<p><em><br></em></p>",
-   "classGroupId": "csch_113QRWkf6Krz16jkmx",
-   "capacity": 5,
-   "numberRegistered": 4,
-   "availableOnlineBookings": 1,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j4um",
-   "classServiceId": "csvc_113QRWkf6Krz16jDGz",
-   "startDateTime": "2026-12-16T17:00:00.0000000Z",
-   "duration": 180,
-   "endDateTime": "2026-12-16T20:00:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFbpz",
-     "displayLabel": "Terry Cavanagh"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    }
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-16T08:00:00Z",
-   "bookingWindowEnd": "2026-12-16T17:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": [],
-   "classInfo": {
-    "levelName": null,
-    "prerequisiteNote": null,
-    "clientTypes": null,
-    "age": null,
-    "isSubstitute": false
-   },
-   "startingPrice": null
-  },
-  {
-   "id": "cinst_113QRWkf6Krz16t687",
-   "name": "Watercolor Holiday Cards - 1 Day - $55",
-   "description": "<div>Watercolor Holiday Greeting Cards\n<p>3 Hours - $55</p>\n<p>Fall leaves and wintry landscapes. Let's make our own holiday cards with expert Troy Corliss, and sample a smorgasbord of watercolor techniques!</p>\n<p>This will be an open workshop format. No prior experience with watercolors necessary. Bring your curiosity and desire for shared experimentation.</p>\n<p>All materials are provided.</p>\n<p><em>12 students maximum.</em><br><em>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult</em>.</p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.<br>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
-   "classGroupId": "csch_113QRWkf6Krz16jks3",
-   "capacity": 12,
-   "numberRegistered": 4,
-   "availableOnlineBookings": 8,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j47z",
-   "classServiceId": "csvc_113QRWkf6Krz16jDK2",
-   "startDateTime": "2026-12-16T17:00:00.0000000Z",
-   "duration": 180,
-   "endDateTime": "2026-12-16T20:00:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFcKU",
-     "displayLabel": "Troy Corliss"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    }
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-16T08:00:00Z",
-   "bookingWindowEnd": "2026-12-16T17:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": [],
-   "classInfo": {
-    "levelName": null,
-    "prerequisiteNote": null,
-    "clientTypes": null,
-    "age": null,
-    "isSubstitute": false
-   },
-   "startingPrice": null
-  },
-  {
    "id": "cinst_113QRWkf6Krz16spq5",
    "name": "Textiles Open Studio - Members Only",
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
    "classGroupId": "csch_113QRWkf6Krz16jiMa",
    "capacity": 2,
-   "numberRegistered": 3,
+   "numberRegistered": 2,
    "availableOnlineBookings": 0,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4E6",
    "classServiceId": "csvc_113QRWkf6Krz16jBN7",
@@ -2299,6 +2119,66 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16t731",
+   "name": "Crochet 101: Make a Pot Holder - 1 Day - $55",
+   "description": "<p style=\"text-align: left\"><strong>Crochet 101: Make a Pot Holder - 1 Day - $55</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This beginner-level class will teach you the basics to start your crochet journey. The class will include information on choosing the best hook for your yarn, techniques for holding your hook and yarn, foundation chains, and stitches, including single, double, and slip stitches. Use your new skills to make a pot holder during class and learn how you can apply your skills to future projects. Students will receive an 8mm crochet hook and braided cord to make their pot holder.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong><em>Accessibility:</em></strong><em> This class is scheduled to take place in our upstairs classroom, which is accessible by stairs only (no elevator or lift). If needed, we will relocate the class to an accessible downstairs space. To request the downstairs space, or any other reasonable accommodations, please email </em><a target=\"_blank\" rel=\"noopener noreferrer nofollow\"><em>ruby@truckeeroundhouse.org</em></a><em>. No explanation is required.</em></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Ages 12 &amp; over.&nbsp; All students aged 15 and under must be chaperoned by an adult also taking the class.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">5 students max</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmMX",
+   "capacity": 5,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 5,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4PF",
+   "classServiceId": "csvc_113QRWkf6Krz16jAK5",
+   "startDateTime": "2027-01-14T01:00:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-14T04:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFb5F",
+     "displayLabel": "Jane Rudolph-Bloom"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    }
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-16T08:00:00Z",
+   "bookingWindowEnd": "2027-01-14T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16spu9",
    "name": "Textiles Open Studio - Members Only",
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
@@ -2904,8 +2784,8 @@
    "description": "<div><strong>Wood Shop 102: Make a Picture Frame</strong></div>\n<div><strong>2 Days - $145</strong></div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Wood Shop 101 or previous wood shop experience</strong></div>\n<div>&nbsp;</div>\n<div>The broad goal for this 2-day course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot intermediate woodshop projects.</div>\n<div>&nbsp;</div>\n<div>The course includes the fundamental woodshop machines: Planer, Jointer, Router, and Drum Sander. Students will get hands-on experience with these woodshop tools and machines, and learn how to make a picture frame by the end of the workshop.</div>\n<div>&nbsp;</div>\n<div><strong>This course counts as a safety checkout for members.</strong></div>\n<p>At the end of the course, students will be able to:</p>\n<ul>\n<li>Learn, have fun, and safely create projects in the woodshop, while also managing expectations</li>\n<li>Square a rough sawn or reclaimed piece of wood with the joiner and planer</li>\n<li>Set up and use a router to finish an edge</li>\n<li>Use a jig on the table saw to create a specialized cut (Wood insert - 45-degree jig on table saw)</li>\n<li>Use the biscuit joiner to add strength to a wood joint</li>\n<li>Create finer finish miter joints</li>\n<li>Select and apply finishes to woods (Teak or linseed oil)</li>\n<li>Use appropriate tools of the Wood Shop to prepare, clean, and dimension wood to create a picture frame (potentially with reclaimed wood)</li>\n<li>Be a steward of the Wood Shop</li>\n<li>Clean up thoroughly after using the Wood Shop</li>\n</ul>\n<div>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.</div>\n<div>&nbsp;</div>\n<div>Maximum 4 students.</div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Woodshop 101 or intermediate woodworking skills.</strong></div>\n<div><strong><br></strong></div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jmCN",
    "capacity": 4,
-   "numberRegistered": 2,
-   "availableOnlineBookings": 2,
+   "numberRegistered": 3,
+   "availableOnlineBookings": 1,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
    "classServiceId": "csvc_113QRWkf6Krz16j92p",
    "startDateTime": "2027-01-25T01:30:00.0000000Z",
@@ -3024,8 +2904,8 @@
    "description": "<div><strong>Wood Shop 102: Make a Picture Frame</strong></div>\n<div><strong>2 Days - $145</strong></div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Wood Shop 101 or previous wood shop experience</strong></div>\n<div>&nbsp;</div>\n<div>The broad goal for this 2-day course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot intermediate woodshop projects.</div>\n<div>&nbsp;</div>\n<div>The course includes the fundamental woodshop machines: Planer, Jointer, Router, and Drum Sander. Students will get hands-on experience with these woodshop tools and machines, and learn how to make a picture frame by the end of the workshop.</div>\n<div>&nbsp;</div>\n<div><strong>This course counts as a safety checkout for members.</strong></div>\n<p>At the end of the course, students will be able to:</p>\n<ul>\n<li>Learn, have fun, and safely create projects in the woodshop, while also managing expectations</li>\n<li>Square a rough sawn or reclaimed piece of wood with the joiner and planer</li>\n<li>Set up and use a router to finish an edge</li>\n<li>Use a jig on the table saw to create a specialized cut (Wood insert - 45-degree jig on table saw)</li>\n<li>Use the biscuit joiner to add strength to a wood joint</li>\n<li>Create finer finish miter joints</li>\n<li>Select and apply finishes to woods (Teak or linseed oil)</li>\n<li>Use appropriate tools of the Wood Shop to prepare, clean, and dimension wood to create a picture frame (potentially with reclaimed wood)</li>\n<li>Be a steward of the Wood Shop</li>\n<li>Clean up thoroughly after using the Wood Shop</li>\n</ul>\n<div>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.</div>\n<div>&nbsp;</div>\n<div>Maximum 4 students.</div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Woodshop 101 or intermediate woodworking skills.</strong></div>\n<div><strong><br></strong></div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jmCN",
    "capacity": 4,
-   "numberRegistered": 2,
-   "availableOnlineBookings": 2,
+   "numberRegistered": 3,
+   "availableOnlineBookings": 1,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4G8",
    "classServiceId": "csvc_113QRWkf6Krz16j92p",
    "startDateTime": "2027-01-26T01:30:00.0000000Z",
@@ -5424,8 +5304,8 @@
    "description": "<div><strong>Introduction to Basic MIG Welding</strong></div>\n<div><strong>3 hours, $65</strong></div>\n<div><br>Learn basic MIG welder machine operation and safety. This class is geared towards those new to welding or those looking to brush up on skills.\n<p>All participants must wear appropriate clothing for working in an active metal shop. Please wear closed-toed shoes, long sleeves, and long pants. Pants and shirts should be made of cotton, denim, or leather. No synthetic fibers of any kind. If you own a welding helmet or gloves, please bring them. If you do not own these, we have some for use.</p>\n<p>Ages 12 and over. Students 15 and under must be accompanied by adult also taking the class.</p>\n<p><br>Maximum 6 students.</p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
    "classGroupId": "csch_113QRWkf6Krz16jm5F",
    "capacity": 6,
-   "numberRegistered": 0,
-   "availableOnlineBookings": 6,
+   "numberRegistered": 1,
+   "availableOnlineBookings": 5,
    "sessionTypeId": "ctype_113QRWkf6Krz16j3nf",
    "classServiceId": "csvc_113QRWkf6Krz16j8iW",
    "startDateTime": "2027-03-06T01:30:00.0000000Z",

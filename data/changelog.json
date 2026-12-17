@@ -1120,5 +1120,37 @@
   "name": "Crochet 101: Make a Pot Holder",
   "start": "2027-01-14T01:00:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-12-17T05:50:05Z",
+  "type": "fully_booked",
+  "class_id": "cinst_113QRWkf6Krz16t478",
+  "name": "Reusable Gift Bag - Free KTG Reuse & Repair Workshop",
+  "start": "2026-12-19T01:00:00Z",
+  "kind": "p"
+ },
+ {
+  "at": "2026-12-17T05:50:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t742",
+  "name": "Repairs, Alterations & Modifications - Free KTG Reuse & Repair Workshop",
+  "start": "2027-01-23T01:00:00Z",
+  "kind": "p"
+ },
+ {
+  "at": "2026-12-17T05:50:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t7A8",
+  "name": "Electronics Repair - Free KTG Reuse & Repair Workshop",
+  "start": "2027-02-22T01:00:00Z",
+  "kind": "p"
+ },
+ {
+  "at": "2026-12-17T05:50:05Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t753",
+  "name": "Taller gratuito: reparación y arreglo de ropa - Free workshop in Spanish",
+  "start": "2027-02-27T01:00:00Z",
+  "kind": "p"
  }
 ]

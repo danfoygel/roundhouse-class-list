@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-17T13:00:09Z",
+  "fetched_at": "2026-12-17T22:03:08Z",
   "widget_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/d2308654707/schedule",
   "timezone": "America/Los_Angeles",
   "first_day": "2026-12-17",
@@ -534,7 +534,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
    "waitlistable": true,
@@ -594,10 +605,21 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
-   "waitlistable": false,
+   "waitlistable": true,
    "cancelled": false,
    "isBookableOnline": true,
    "bookingWindowStart": "2026-12-17T08:00:00Z",
@@ -654,7 +676,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -714,7 +747,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
    "waitlistable": true,
@@ -774,7 +818,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
    "waitlistable": true,
@@ -834,7 +889,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
    "waitlistable": true,
@@ -894,7 +960,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -954,7 +1031,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1014,7 +1102,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1074,7 +1173,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1129,7 +1239,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1189,7 +1310,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1249,7 +1381,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1309,7 +1452,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1369,7 +1523,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
    "waitlistable": true,
@@ -1429,7 +1594,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1489,7 +1665,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1549,7 +1736,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
    "waitlistable": true,
@@ -1609,7 +1807,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1669,7 +1878,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
    "waitlistable": true,
@@ -1729,7 +1949,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1789,7 +2020,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
    "waitlistable": true,
@@ -1849,7 +2091,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
    "waitlistable": true,
@@ -1884,8 +2137,8 @@
    "description": "<p style=\"text-align: left\"><strong>Learn to Sew: Hem Your Pants</strong></p><p style=\"text-align: left\"><strong>1 Day, 3 hours - $65</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Give your pants the perfect fit and learn a practical sewing skill! In this class, you’ll learn how to measure, pin, and hem your own pants for a neat, professional finish. Bring along a pair of pants that need shortening and gain the skills and confidence to make simple clothing alterations at home.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please bring the pants you would like to alter. All other materials are provided. Appropriate for: Beginner, Intermediate.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><em>Ages: 12+. Students aged 15 and under must be accompanied by an adult.</em></p><p style=\"text-align: left\"><em>Maximum 6 students.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
    "classGroupId": "csch_113QRWkf6Krz16jmLW",
    "capacity": 6,
-   "numberRegistered": 3,
-   "availableOnlineBookings": 3,
+   "numberRegistered": 4,
+   "availableOnlineBookings": 2,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4PF",
    "classServiceId": "csvc_113QRWkf6Krz16jDQ7",
    "startDateTime": "2027-01-12T01:30:00.0000000Z",
@@ -1909,7 +2162,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -1969,7 +2233,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2029,7 +2304,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2089,7 +2375,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2149,7 +2446,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2209,7 +2517,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2269,7 +2588,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2329,7 +2659,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2389,7 +2730,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2449,7 +2801,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2509,7 +2872,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2569,7 +2943,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2629,7 +3014,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2689,7 +3085,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2749,7 +3156,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2809,7 +3227,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2869,7 +3298,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2929,7 +3369,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -2989,7 +3440,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3049,7 +3511,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3109,7 +3582,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3169,7 +3653,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3229,7 +3724,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3289,7 +3795,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": false,
    "waitlistable": true,
@@ -3349,7 +3866,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3409,7 +3937,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3469,7 +4008,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3529,7 +4079,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3589,7 +4150,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3649,7 +4221,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3709,7 +4292,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3769,7 +4363,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3829,7 +4434,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3889,7 +4505,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -3949,7 +4576,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4009,7 +4647,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4069,7 +4718,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4129,7 +4789,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4189,7 +4860,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4224,8 +4906,8 @@
    "description": "<div><strong>Sewing 101 - Practical Sewing Fundamentals -&nbsp;$145</strong></div>\n<div>2 Days - 3 Hours each day</div>\n<div>&nbsp;</div>\n<div>The broad goal of this course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic sewing projects. Students are not expected to have any prior textile experience and the information should be a helpful refresher for anyone looking to get back into the textile shop. <br><br>This course is designed to give students hands-on experience with the home sewing machine and work on a project.</div>\n<div>&nbsp;</div>\n<div>At the end of the course, students will be able to:</div>\n<ul>\n<li>Learn, have fun, and be inspired in the textile shop while also managing expectations on new projects</li>\n<li>Be a steward of the textile shop</li>\n<li>Identify different types of fabrics and their appropriateness for different projects</li>\n<li>Perform basic hand sewing techniques / repairs including measuring, cutting, pinning, and stitching fabric</li>\n<li>Set up and operate a home sewing machine</li>\n<li>Plan and carry out a sewing project</li>\n</ul>\n<p><strong>This class counts as a safety checkout for members to use the Roundhouse Heavy Duty Singer machines.</strong></p>\n<p><em>Max 4 students</em></p>\n<p><em>Ages: 12 and above. Students under the age of 16 must attend with an adult also taking the course.&nbsp;</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
    "classGroupId": "csch_113QRWkf6Krz16jmGS",
    "capacity": 4,
-   "numberRegistered": 1,
-   "availableOnlineBookings": 3,
+   "numberRegistered": 2,
+   "availableOnlineBookings": 2,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4fX",
    "classServiceId": "csvc_113QRWkf6Krz16j8ym",
    "startDateTime": "2027-02-16T17:00:00.0000000Z",
@@ -4249,7 +4931,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4309,7 +5002,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4369,7 +5073,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4429,7 +5144,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4489,7 +5215,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4549,7 +5286,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4609,7 +5357,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4669,7 +5428,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4729,7 +5499,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4789,7 +5570,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4849,7 +5641,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4884,8 +5687,8 @@
    "description": "<div><strong>Sewing 101 - Practical Sewing Fundamentals -&nbsp;$145</strong></div>\n<div>2 Days - 3 Hours each day</div>\n<div>&nbsp;</div>\n<div>The broad goal of this course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic sewing projects. Students are not expected to have any prior textile experience and the information should be a helpful refresher for anyone looking to get back into the textile shop. <br><br>This course is designed to give students hands-on experience with the home sewing machine and work on a project.</div>\n<div>&nbsp;</div>\n<div>At the end of the course, students will be able to:</div>\n<ul>\n<li>Learn, have fun, and be inspired in the textile shop while also managing expectations on new projects</li>\n<li>Be a steward of the textile shop</li>\n<li>Identify different types of fabrics and their appropriateness for different projects</li>\n<li>Perform basic hand sewing techniques / repairs including measuring, cutting, pinning, and stitching fabric</li>\n<li>Set up and operate a home sewing machine</li>\n<li>Plan and carry out a sewing project</li>\n</ul>\n<p><strong>This class counts as a safety checkout for members to use the Roundhouse Heavy Duty Singer machines.</strong></p>\n<p><em>Max 4 students</em></p>\n<p><em>Ages: 12 and above. Students under the age of 16 must attend with an adult also taking the course.&nbsp;</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
    "classGroupId": "csch_113QRWkf6Krz16jmGS",
    "capacity": 4,
-   "numberRegistered": 1,
-   "availableOnlineBookings": 3,
+   "numberRegistered": 2,
+   "availableOnlineBookings": 2,
    "sessionTypeId": "ctype_113QRWkf6Krz16j4fX",
    "classServiceId": "csvc_113QRWkf6Krz16j8ym",
    "startDateTime": "2027-02-23T17:00:00.0000000Z",
@@ -4909,7 +5712,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -4969,7 +5783,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5029,7 +5854,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5089,7 +5925,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5149,7 +5996,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5209,7 +6067,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5269,7 +6138,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5329,7 +6209,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5389,7 +6280,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5449,7 +6351,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5509,7 +6422,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5569,7 +6493,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5629,7 +6564,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5689,7 +6635,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5749,7 +6706,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5809,7 +6777,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5869,7 +6848,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5929,7 +6919,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -5989,7 +6990,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -6049,7 +7061,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,
@@ -6109,7 +7132,18 @@
       "isoDecimalDigits": 2,
       "subUnitMultiplier": 100
      }
-    }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
    },
    "bookable": true,
    "waitlistable": false,

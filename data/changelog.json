@@ -1152,5 +1152,13 @@
   "name": "Taller gratuito: reparación y arreglo de ropa - Free workshop in Spanish",
   "start": "2027-02-27T01:00:00Z",
   "kind": "p"
+ },
+ {
+  "at": "2026-12-17T22:03:08Z",
+  "type": "spot_opened",
+  "class_id": "cinst_113QRWkf6Krz16t478",
+  "name": "Reusable Gift Bag - Free KTG Reuse & Repair Workshop",
+  "start": "2026-12-19T01:00:00Z",
+  "kind": "p"
  }
 ]

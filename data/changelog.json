@@ -1160,5 +1160,13 @@
   "name": "Reusable Gift Bag - Free KTG Reuse & Repair Workshop",
   "start": "2026-12-19T01:00:00Z",
   "kind": "p"
+ },
+ {
+  "at": "2026-12-18T21:58:01Z",
+  "type": "fully_booked",
+  "class_id": "cinst_113QRWkf6Krz16spq5",
+  "name": "Textiles Open Studio",
+  "start": "2026-12-18T22:00:00Z",
+  "kind": "m"
  }
 ]

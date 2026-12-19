@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-19T17:02:43Z",
+  "fetched_at": "2026-12-19T21:16:25Z",
   "widget_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/d2308654707/schedule",
   "timezone": "America/Los_Angeles",
   "first_day": "2026-12-19",
@@ -503,77 +503,6 @@
   }
  ],
  "classes": [
-  {
-   "id": "cinst_113QRWkf6Krz16sKwg",
-   "name": "Public Tour - Come Check Out the Space",
-   "description": "<div>This is a great opportunity to check out the space and learn about the great equipment, classes and community that we offer at the Roundhouse. Most tours last about 20 minutes.</div>",
-   "classGroupId": "csch_113QRWkf6Krz16jh4J",
-   "capacity": 10,
-   "numberRegistered": 1,
-   "availableOnlineBookings": 9,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j44w",
-   "classServiceId": "csvc_113QRWkf6Krz16j5C3",
-   "startDateTime": "2026-12-19T21:00:00.0000000Z",
-   "duration": 30,
-   "endDateTime": "2026-12-19T21:30:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFbcn",
-     "displayLabel": "Volunteer Volunteer"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    },
-    "address": {
-     "street": "12116 Chandelle Way, Suite E3",
-     "addressLine2": "",
-     "city": "Truckee",
-     "state": "CA",
-     "postalCode": "96161",
-     "country": "US"
-    },
-    "phone": "5305824007",
-    "phoneExtension": null,
-    "amenities": []
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-19T08:00:00Z",
-   "bookingWindowEnd": "2026-12-19T21:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": [],
-   "classInfo": {
-    "levelName": null,
-    "prerequisiteNote": null,
-    "clientTypes": null,
-    "age": null,
-    "isSubstitute": false
-   },
-   "startingPrice": null
-  },
   {
    "id": "cinst_113QRWkf6Krz16t6BA",
    "name": "3D Printing 101: Bambu Lab X1 & H2D - 1 Day - $55",

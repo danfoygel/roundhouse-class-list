@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-20T21:35:30Z",
+  "fetched_at": "2026-12-21T05:38:03Z",
   "widget_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/d2308654707/schedule",
   "timezone": "America/Los_Angeles",
   "first_day": "2026-12-20",
@@ -503,77 +503,6 @@
   }
  ],
  "classes": [
-  {
-   "id": "cinst_113QRWkf6Krz16t6BA",
-   "name": "3D Printing 101: Bambu Lab X1 & H2D - 1 Day - $55",
-   "description": "<div><strong>3D Printing 101: Bambu Lab X1 &amp;&nbsp;H2D $55</strong></div>\n<div><strong>1 Day, 3 Hours</strong></div>\n<div>&nbsp;</div>\n<div>This course is designed to teach the fundamentals of 3D printing. Students will learn about all the tools they need to design and launch their own 3D printing projects using our Bambu X1 Carbon and H2D printers. If you are a Roundhouse member, this is a safety checkout to use these machines.</div>\n<div>&nbsp;</div>\n<div>We will cover basic theory, limitations, and possibilities, as well as translating virtual objects into a language the printer can understand, controlling the printer, and basic post-processing. Jump in and learn how to print your ideas into 3D reality!</div>\n<div><br>This is not a 3D design class, and students do not need any design experience.</div>\n<div>&nbsp;</div>\n<div>5 students max.</div>\n<div><br>Must be age 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org.</p>\n</div>",
-   "classGroupId": "csch_113QRWkf6Krz16jkam",
-   "capacity": 5,
-   "numberRegistered": 5,
-   "availableOnlineBookings": 0,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j3ph",
-   "classServiceId": "csvc_113QRWkf6Krz16j9vh",
-   "startDateTime": "2026-12-21T01:00:00.0000000Z",
-   "duration": 180,
-   "endDateTime": "2026-12-21T04:00:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFbep",
-     "displayLabel": "Dory Breaux"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    },
-    "address": {
-     "street": "12116 Chandelle Way, Suite E3",
-     "addressLine2": "",
-     "city": "Truckee",
-     "state": "CA",
-     "postalCode": "96161",
-     "country": "US"
-    },
-    "phone": "5305824007",
-    "phoneExtension": null,
-    "amenities": []
-   },
-   "bookable": false,
-   "waitlistable": true,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-20T08:00:00Z",
-   "bookingWindowEnd": "2026-12-21T01:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": [],
-   "classInfo": {
-    "levelName": null,
-    "prerequisiteNote": null,
-    "clientTypes": null,
-    "age": null,
-    "isSubstitute": false
-   },
-   "startingPrice": null
-  },
   {
    "id": "cinst_113QRWkf6Krz16t6KJ",
    "name": "Lathe 101: Make a Hanging Ornament - 2 Days - $165",
@@ -2842,6 +2771,77 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16t8A7",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-01-20T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-01-20T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-01-20T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t5cc",
    "name": "CNC Boss Laser Mentor Hours - Members Only",
    "description": "<p style=\"text-align: left\"><strong>CNC Boss Laser Mentor Hours are to help active Roundhouse members who have taken our CNC Boss Laser 101 course and need guidance on a project.</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Come with your design and materials ready to work with our expert volunteers for mentored help on Lightburn and Boss Laser machine operation. Free to members.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please only sign up if you need guidance on a project and for one hour and leave space for everyone.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>You MUST have taken our Boss Laser 101 workshop and be an active Roundhouse Member in order to sign up for Mentor Hours.</strong></p>",
@@ -2858,6 +2858,77 @@
     {
      "id": "sspec_113QRWkf6Krz9wFa1C",
      "displayLabel": "James  Cole"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-01-21T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16t9yu",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-01-21T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-01-21T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
     }
    ],
    "location": {
@@ -3552,6 +3623,148 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16t8B8",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-01-27T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-01-27T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-01-27T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16t9zv",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-01-28T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-01-28T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-01-28T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16spwB",
    "name": "Textiles Open Studio - Members Only",
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
@@ -3907,6 +4120,77 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16t874",
+   "name": "Crochet Open Studio - Free to Member, $45 Non-Members",
+   "description": "<p style=\"text-align: left\"><strong>Crochet Open Studio</strong></p><p style=\"text-align: left\"><strong>Free to Member, $45 Non-Members</strong></p><p style=\"text-align: left\"><strong>3 Hours</strong></p><p style=\"text-align: left\"><strong>&nbsp;</strong></p><p style=\"text-align: left\">Come down to crochet with our volunteer and crochet instructor, Jane Rudolph-Bloom. Bring your own projects and get mentored help or just enjoy some socialization while you crochet.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This Open Studio is for those who have some crochet experience. If you are new to crochet, please take Crochet 101 or a beginning-level crochet class.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">First Mondays of every month from 5pm - 8pm.</p><p style=\"text-align: left\">12 and over. Under 15 must be accompanied by an adult.</p><p style=\"text-align: left\">Maximum 4 students</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong><em>Accessibility:</em></strong><em> This class is scheduled to take place in our upstairs classroom, which is accessible by stairs only (no elevator or lift). If needed, we will relocate the class to an accessible downstairs space. To request the downstairs space, or any other reasonable accommodations, please email </em><a target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span style=\"color: inherit\"><em>ruby@truckeeroundhouse.org</em></span></a><em>. No explanation is required.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmXh",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4pg",
+   "classServiceId": "csvc_113QRWkf6Krz16jAxi",
+   "startDateTime": "2027-02-02T01:00:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-02-02T04:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFb5F",
+     "displayLabel": "Jane Rudolph-Bloom"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-02-02T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t71z",
    "name": "Crochet 102: Make a Beanie - 1 Day - $65",
    "description": "<div><strong>Crochet 102: Make a Beanie - $65</strong></div>\n<div><strong>1 Day, 3 hours</strong></div>\n<div><strong><br></strong></div>\n<div><strong>Prerequisite: Basic crochet experience or Crochet 101</strong></div>\n<div>&nbsp;</div>\n<div>Learn to crochet your own beanies with our friend Jane! This class will teach you how to crochet in the round, and you'll learn new skills like the magic circle, half double crochet, slip stitch, and increasing&nbsp;stitches.</div>\n<div>&nbsp;</div>\n<div>Use your new skills of working in the round to make a beanie and learn how you can apply them&nbsp;to future projects!</div>\n<div>&nbsp;</div>\n<div>Yarn and hook to take home are included with class fee!</div>\n<div><br>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult.</div>\n<div><br>Maximum 5 students.\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.<br>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
@@ -4120,6 +4404,77 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16t8C9",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-02-03T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-02-03T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-02-03T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t5ee",
    "name": "CNC Boss Laser Mentor Hours - Members Only",
    "description": "<p style=\"text-align: left\"><strong>CNC Boss Laser Mentor Hours are to help active Roundhouse members who have taken our CNC Boss Laser 101 course and need guidance on a project.</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Come with your design and materials ready to work with our expert volunteers for mentored help on Lightburn and Boss Laser machine operation. Free to members.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please only sign up if you need guidance on a project and for one hour and leave space for everyone.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>You MUST have taken our Boss Laser 101 workshop and be an active Roundhouse Member in order to sign up for Mentor Hours.</strong></p>",
@@ -4136,6 +4491,77 @@
     {
      "id": "sspec_113QRWkf6Krz9wFa1C",
      "displayLabel": "James  Cole"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-02-04T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tA1w",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-02-04T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-02-04T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
     }
    ],
    "location": {
@@ -4617,6 +5043,148 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16t8DA",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-02-10T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-02-10T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-02-10T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tA2x",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-02-11T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-02-11T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-02-11T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16spyD",
    "name": "Textiles Open Studio - Members Only",
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
@@ -4972,6 +5540,77 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16t8EB",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-02-17T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-02-17T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-02-17T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t5gg",
    "name": "CNC Boss Laser Mentor Hours - Members Only",
    "description": "<p style=\"text-align: left\"><strong>CNC Boss Laser Mentor Hours are to help active Roundhouse members who have taken our CNC Boss Laser 101 course and need guidance on a project.</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Come with your design and materials ready to work with our expert volunteers for mentored help on Lightburn and Boss Laser machine operation. Free to members.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please only sign up if you need guidance on a project and for one hour and leave space for everyone.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>You MUST have taken our Boss Laser 101 workshop and be an active Roundhouse Member in order to sign up for Mentor Hours.</strong></p>",
@@ -4988,6 +5627,77 @@
     {
      "id": "sspec_113QRWkf6Krz9wFa1C",
      "displayLabel": "James  Cole"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-02-18T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tA3y",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-02-18T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-02-18T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
     }
    ],
    "location": {
@@ -5753,6 +6463,148 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16t8FC",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-02-24T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-02-24T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-02-24T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tA4z",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-02-25T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-02-25T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-02-25T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16sq1F",
    "name": "Textiles Open Studio - Members Only",
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
@@ -6108,6 +6960,77 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16t8GD",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-03-03T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-03-03T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-03-03T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t5ii",
    "name": "CNC Boss Laser Mentor Hours - Members Only",
    "description": "<p style=\"text-align: left\"><strong>CNC Boss Laser Mentor Hours are to help active Roundhouse members who have taken our CNC Boss Laser 101 course and need guidance on a project.</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Come with your design and materials ready to work with our expert volunteers for mentored help on Lightburn and Boss Laser machine operation. Free to members.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please only sign up if you need guidance on a project and for one hour and leave space for everyone.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>You MUST have taken our Boss Laser 101 workshop and be an active Roundhouse Member in order to sign up for Mentor Hours.</strong></p>",
@@ -6124,6 +7047,77 @@
     {
      "id": "sspec_113QRWkf6Krz9wFa1C",
      "displayLabel": "James  Cole"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-03-04T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tA5_",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-03-04T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-03-04T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
     }
    ],
    "location": {
@@ -6654,6 +7648,148 @@
    "isBookableOnline": true,
    "bookingWindowStart": "2026-12-20T08:00:00Z",
    "bookingWindowEnd": "2027-03-09T22:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16t8HE",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-03-10T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-03-10T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-03-10T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tA61",
+   "name": "Wood Shop Open Studio - Members Only",
+   "description": "<p style=\"text-align: left\"><strong>Wood Shop Open Studio - Members Only</strong></p><p style=\"text-align: left\"><strong>Must be safety checked in the wood shop.<br></strong></p><p style=\"text-align: left\">Wood Shop Open Studio is a great way for active members to get extra help on a project or tool from one of our expert wood shop volunteers.&nbsp;Please bring your own materials and project or project idea to work on.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">This is not a class. Being an active Roundhouse Member and safety-checked in the Roundhouse wood shop is required.&nbsp;</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Please sign up by 10PM Friday night so the host will know to be there. If the time doesn't work for you, please SLACK message the instructor to arrange other times and days.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Limited to one person per session. Free to members only.&nbsp;<br><br>You can message the instructor in advance on SLACK regarding what you want to work on so he can bring additional learning resources to help you reach your specific goals.&nbsp;</p><p style=\"text-align: left\">Ages 12 and over. Members under 15 must be accompanied by adult.</p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmYi",
+   "capacity": 1,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 1,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
+   "classServiceId": "csvc_113QRWkf6Krz16j7K8",
+   "startDateTime": "2027-03-11T01:00:00.0000000Z",
+   "duration": 120,
+   "endDateTime": "2027-03-11T03:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZQc",
+     "displayLabel": "Jack Kashtan"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-20T08:00:00Z",
+   "bookingWindowEnd": "2027-03-11T01:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
    "earlyAccessMembershipIds": [],

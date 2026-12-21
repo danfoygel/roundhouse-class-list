@@ -1312,5 +1312,67 @@
   "name": "Wood Shop Open Studio",
   "start": "2027-03-11T01:00:00Z",
   "kind": "m"
+ },
+ {
+  "at": "2026-12-21T15:15:10Z",
+  "type": "time_changed",
+  "class_id": "cinst_113QRWkf6Krz16t5YY",
+  "name": "CNC Boss Laser Mentor Hours",
+  "start": "2026-12-24T00:00:00Z",
+  "kind": "m",
+  "detail": {
+   "was_start": "2026-12-24T01:00:00Z",
+   "was_start_label": "Wed Dec 23, 2026, 5:00 PM",
+   "was_duration": 30,
+   "duration": 90
+  }
+ },
+ {
+  "at": "2026-12-21T15:15:10Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t885",
+  "name": "Wood Shop Open Studio",
+  "start": "2027-01-06T01:00:00Z",
+  "kind": "m"
+ },
+ {
+  "at": "2026-12-21T15:15:10Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t9ws",
+  "name": "Wood Shop Open Studio",
+  "start": "2027-01-07T01:00:00Z",
+  "kind": "m"
+ },
+ {
+  "at": "2026-12-21T15:15:10Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t896",
+  "name": "Wood Shop Open Studio",
+  "start": "2027-01-13T01:00:00Z",
+  "kind": "m"
+ },
+ {
+  "at": "2026-12-21T15:15:10Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t9xt",
+  "name": "Wood Shop Open Studio",
+  "start": "2027-01-14T01:00:00Z",
+  "kind": "m"
+ },
+ {
+  "at": "2026-12-21T15:15:10Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16t8JF",
+  "name": "Wood Shop Open Studio",
+  "start": "2027-03-17T00:00:00Z",
+  "kind": "m"
+ },
+ {
+  "at": "2026-12-21T15:15:10Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16tA72",
+  "name": "Wood Shop Open Studio",
+  "start": "2027-03-18T00:00:00Z",
+  "kind": "m"
  }
 ]

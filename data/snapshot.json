@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-23T13:46:27Z",
+  "fetched_at": "2026-12-23T22:55:02Z",
   "widget_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/d2308654707/schedule",
   "timezone": "America/Los_Angeles",
   "first_day": "2026-12-23",
@@ -1919,6 +1919,77 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16tBpi",
+   "name": "Ceramics: Intro to Handbuilding - 3 days - $150",
+   "description": "<div><strong>Ceramics: Intro to Handbuilding</strong></div>\n<div>3 consecutive Tuesdays, 3 hours each session</div>\n<div>&nbsp;</div>\n<div>Experience making handbuilt sculptural and functional forms in clay with our very own ceramics expert, David VanderJagt! Handbuilding is a ceramics technique that allows you to create forms with clay and your hands, without using a throwing wheel.&nbsp;</div>\n<div>\n<p>In this introductory course, you will learn the basic handbuilding techniques of pinching, coiling, attachments, and slab rolling. You will leave with a solid foundation in working with clay and the ability to apply your new skill set so you can independently make your own functional handbuilt pieces.&nbsp;</p>\n<p><em>Maximum 6 students. All materials included during class.</em></p>\n<p><em>Ages 12 and above. Students aged 15 and under must be accompanied by an adult.</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p>\n<p>Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmcn",
+   "capacity": 6,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 6,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4gY",
+   "classServiceId": "csvc_113QRWkf6Krz16jB4p",
+   "startDateTime": "2027-01-12T17:00:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-12T20:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZcp",
+     "displayLabel": "David  VanderJagt"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-23T08:00:00Z",
+   "bookingWindowEnd": "2027-01-12T17:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t4ef",
    "name": "Textiles Open Studio - Members Only",
    "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
@@ -2558,6 +2629,77 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16tBtn",
+   "name": "Learn to Sew: Apron - 1 Day - $55",
+   "description": "<p style=\"text-align: left\">Learn to sew while making a fun cooking apron. Pick from our wide variety of fabrics and design the perfect fit and styled kitchen wear!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Class includes instruction in machine sewing, serging, hand sewing, basic construction and design.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><em>Maximum 6 Students.</em></p><p style=\"text-align: left\"><em>Ages: 12+. Students and 15 and under must be accompanied by an adult.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p><p style=\"text-align: left\"><br>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmep",
+   "capacity": 6,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 6,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4PF",
+   "classServiceId": "csvc_113QRWkf6Krz16j9L7",
+   "startDateTime": "2027-01-19T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-19T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFcz8",
+     "displayLabel": "Bella Brinkman"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-23T08:00:00Z",
+   "bookingWindowEnd": "2027-01-19T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t6ut",
    "name": "Sewing 101 - Practical Sewing Fundamentals - 2 Days -$145",
    "description": "<div><strong>Sewing 101 - Practical Sewing Fundamentals -&nbsp;$145</strong></div>\n<div>2 Days - 3 Hours each day</div>\n<div>&nbsp;</div>\n<div>The broad goal of this course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot basic sewing projects. Students are not expected to have any prior textile experience and the information should be a helpful refresher for anyone looking to get back into the textile shop. <br><br>This course is designed to give students hands-on experience with the home sewing machine and work on a project.</div>\n<div>&nbsp;</div>\n<div>At the end of the course, students will be able to:</div>\n<ul>\n<li>Learn, have fun, and be inspired in the textile shop while also managing expectations on new projects</li>\n<li>Be a steward of the textile shop</li>\n<li>Identify different types of fabrics and their appropriateness for different projects</li>\n<li>Perform basic hand sewing techniques / repairs including measuring, cutting, pinning, and stitching fabric</li>\n<li>Set up and operate a home sewing machine</li>\n<li>Plan and carry out a sewing project</li>\n</ul>\n<p><strong>This class counts as a safety checkout for members to use the Roundhouse Heavy Duty Singer machines.</strong></p>\n<p><em>Max 4 students</em></p>\n<p><em>Ages: 12 and above. Students under the age of 16 must attend with an adult also taking the course.&nbsp;</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
@@ -2574,6 +2716,77 @@
     {
      "id": "sspec_113QRWkf6Krz9wFcz8",
      "displayLabel": "Bella Brinkman"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-23T08:00:00Z",
+   "bookingWindowEnd": "2027-01-19T17:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tBqj",
+   "name": "Ceramics: Intro to Handbuilding - 3 days - $150",
+   "description": "<div><strong>Ceramics: Intro to Handbuilding</strong></div>\n<div>3 consecutive Tuesdays, 3 hours each session</div>\n<div>&nbsp;</div>\n<div>Experience making handbuilt sculptural and functional forms in clay with our very own ceramics expert, David VanderJagt! Handbuilding is a ceramics technique that allows you to create forms with clay and your hands, without using a throwing wheel.&nbsp;</div>\n<div>\n<p>In this introductory course, you will learn the basic handbuilding techniques of pinching, coiling, attachments, and slab rolling. You will leave with a solid foundation in working with clay and the ability to apply your new skill set so you can independently make your own functional handbuilt pieces.&nbsp;</p>\n<p><em>Maximum 6 students. All materials included during class.</em></p>\n<p><em>Ages 12 and above. Students aged 15 and under must be accompanied by an adult.</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p>\n<p>Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmcn",
+   "capacity": 6,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 6,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4gY",
+   "classServiceId": "csvc_113QRWkf6Krz16jB4p",
+   "startDateTime": "2027-01-19T17:00:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-19T20:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZcp",
+     "displayLabel": "David  VanderJagt"
     }
    ],
    "location": {
@@ -3197,6 +3410,77 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16tBsm",
+   "name": "Ceramics Skill-Building: Surface Carving Techniques - 1 Day - $75",
+   "description": "<p style=\"text-align: left\">Ceramics Skill-Building: Trimming &amp; Surface Carving - $75</p><p style=\"text-align: left\">1 Day, 3 hours</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>Participants must have taken Ceramics 101 or have a basic level of ceramic knowledge and experience.</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This one-day class with our wonderful volunteer and ceramics artist, David VanderJagt, will cover the essential techniques of trimming and surface carving your greenware pieces. Learn how to refine the foot and form of your pieces through trimming, then explore decorative surface carving methods to add texture and personal style, and lighten your pieces.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>What to Bring: </strong>Please bring 2–4 leather-hard pieces ready to trim. Tools will be provided, but feel free to bring your own favorites.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>Prerequisite:</strong> Some ceramics experience is required. This class is perfect for students who are ready to refine their work and add creative surface details.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\"><em>Max students: 5</em></p><p style=\"text-align: left\"><em>Ages 12 and above. All students aged 15 and under must be accompanied by an adult.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p><p style=\"text-align: left\"><br>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmdo",
+   "capacity": 5,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 5,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j5A1",
+   "classServiceId": "csvc_113QRWkf6Krz16jBpZ",
+   "startDateTime": "2027-01-24T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-24T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZcp",
+     "displayLabel": "David  VanderJagt"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-23T08:00:00Z",
+   "bookingWindowEnd": "2027-01-24T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16t6ih",
    "name": "Wood Shop 102:  Make a Picture Frame - 2 Days - $145",
    "description": "<div><strong>Wood Shop 102: Make a Picture Frame</strong></div>\n<div><strong>2 Days - $145</strong></div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Wood Shop 101 or previous wood shop experience</strong></div>\n<div>&nbsp;</div>\n<div>The broad goal for this 2-day course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot intermediate woodshop projects.</div>\n<div>&nbsp;</div>\n<div>The course includes the fundamental woodshop machines: Planer, Jointer, Router, and Drum Sander. Students will get hands-on experience with these woodshop tools and machines, and learn how to make a picture frame by the end of the workshop.</div>\n<div>&nbsp;</div>\n<div><strong>This course counts as a safety checkout for members.</strong></div>\n<p>At the end of the course, students will be able to:</p>\n<ul>\n<li>Learn, have fun, and safely create projects in the woodshop, while also managing expectations</li>\n<li>Square a rough sawn or reclaimed piece of wood with the joiner and planer</li>\n<li>Set up and use a router to finish an edge</li>\n<li>Use a jig on the table saw to create a specialized cut (Wood insert - 45-degree jig on table saw)</li>\n<li>Use the biscuit joiner to add strength to a wood joint</li>\n<li>Create finer finish miter joints</li>\n<li>Select and apply finishes to woods (Teak or linseed oil)</li>\n<li>Use appropriate tools of the Wood Shop to prepare, clean, and dimension wood to create a picture frame (potentially with reclaimed wood)</li>\n<li>Be a steward of the Wood Shop</li>\n<li>Clean up thoroughly after using the Wood Shop</li>\n</ul>\n<div>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.</div>\n<div>&nbsp;</div>\n<div>Maximum 4 students.</div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Woodshop 101 or intermediate woodworking skills.</strong></div>\n<div><strong><br></strong></div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
@@ -3459,6 +3743,77 @@
    "isBookableOnline": true,
    "bookingWindowStart": "2026-12-23T08:00:00Z",
    "bookingWindowEnd": "2027-01-26T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tBrk",
+   "name": "Ceramics: Intro to Handbuilding - 3 days - $150",
+   "description": "<div><strong>Ceramics: Intro to Handbuilding</strong></div>\n<div>3 consecutive Tuesdays, 3 hours each session</div>\n<div>&nbsp;</div>\n<div>Experience making handbuilt sculptural and functional forms in clay with our very own ceramics expert, David VanderJagt! Handbuilding is a ceramics technique that allows you to create forms with clay and your hands, without using a throwing wheel.&nbsp;</div>\n<div>\n<p>In this introductory course, you will learn the basic handbuilding techniques of pinching, coiling, attachments, and slab rolling. You will leave with a solid foundation in working with clay and the ability to apply your new skill set so you can independently make your own functional handbuilt pieces.&nbsp;</p>\n<p><em>Maximum 6 students. All materials included during class.</em></p>\n<p><em>Ages 12 and above. Students aged 15 and under must be accompanied by an adult.</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p>\n<p>Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmcn",
+   "capacity": 6,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 6,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4gY",
+   "classServiceId": "csvc_113QRWkf6Krz16jB4p",
+   "startDateTime": "2027-01-26T17:00:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-26T20:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFZcp",
+     "displayLabel": "David  VanderJagt"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-23T08:00:00Z",
+   "bookingWindowEnd": "2027-01-26T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
    "earlyAccessMembershipIds": [],
@@ -5895,6 +6250,77 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16tBmf",
+   "name": "Intermediate Serging: Stretchy Pants - 1 Day - $55",
+   "description": "<p style=\"text-align: left\">Make your very own custom-fitted stretchy pants! Instruction includes design, measuring, pattern making and intermediate serging. Students should bring well-fitting stretch pants to copy. We provide an assortment of stretchy knit fabrics, but students may bring own fabric.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>Prerequisite</strong>: Must have taken Intro to Serging or passed the Serging Safety Checkout.</p><p style=\"text-align: left\"><strong>Note:</strong> As a courtesy to other students, if you cannot rethread a serger, you will be dismissed from the class. Please do NOT sign up for this class if you cannot rethread a serger quickly.&nbsp;</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><em>Intermediate serging. Ages: 15+.</em></p><p style=\"text-align: left\"><em>Max 4 students. Please let us know if you are on the waitlist and have your own serger, by emailing ruby@truckeeroundhouse.org. We may be able to increase the class size.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmak",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4PF",
+   "classServiceId": "csvc_113QRWkf6Krz16jDS9",
+   "startDateTime": "2027-02-20T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-02-20T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz16j3A3",
+     "displayLabel": "Judi Morales"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-23T08:00:00Z",
+   "bookingWindowEnd": "2027-02-20T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16sL6q",
    "name": "Public Tour - Come Check Out the Space",
    "description": "<div>This is a great opportunity to check out the space and learn about the great equipment, classes and community that we offer at the Roundhouse. Most tours last about 20 minutes.</div>",
@@ -7386,6 +7812,77 @@
    "startingPrice": null
   },
   {
+   "id": "cinst_113QRWkf6Krz16tBng",
+   "name": "Sewing 102: Make Your Own Onesie - $145",
+   "description": "<div>Continue your sewing journey and make your very own adult fleece onesie in this 2-session workshop. Design some cozy winter pajamas, a fun costume or post-ski outfit!</div>\n<div>&nbsp;</div>\n<div>Class includes instruction in machine sewing, serging, using a pattern, pattern-making, basic construction, zipper installation, and design.</div>\n<div>&nbsp;</div>\n<div><strong>Fabric not included.&nbsp;Students should bring 3-4 yards of fleece fabric. All other materials are provided.</strong></div>\n<div>&nbsp;</div>\n<div><em>Skill Level:&nbsp;Basic machine sewing skills; either Roundhouse Sewing 101 or some sewing experience.</em></div>\n<div><em><br></em></div>\n<div><em>Max 5 students.</em></div>\n<div>&nbsp;</div>\n<div><em>Ages: 12+. Students under 15 must be accompanied by an adult.</em></div>\n<div>&nbsp;</div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmbm",
+   "capacity": 5,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 5,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4fX",
+   "classServiceId": "csvc_113QRWkf6Krz16j8gU",
+   "startDateTime": "2027-03-06T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-03-06T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz16j3A3",
+     "displayLabel": "Judi Morales"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-23T08:00:00Z",
+   "bookingWindowEnd": "2027-03-06T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
    "id": "cinst_113QRWkf6Krz16sL8s",
    "name": "Public Tour - Come Check Out the Space",
    "description": "<div>This is a great opportunity to check out the space and learn about the great equipment, classes and community that we offer at the Roundhouse. Most tours last about 20 minutes.</div>",
@@ -7936,6 +8433,77 @@
    "earlyAccessUpToDays": null,
    "earlyAccessMembershipIds": [],
    "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tBoh",
+   "name": "Sewing 102: Make Your Own Onesie - $145",
+   "description": "<div>Continue your sewing journey and make your very own adult fleece onesie in this 2-session workshop. Design some cozy winter pajamas, a fun costume or post-ski outfit!</div>\n<div>&nbsp;</div>\n<div>Class includes instruction in machine sewing, serging, using a pattern, pattern-making, basic construction, zipper installation, and design.</div>\n<div>&nbsp;</div>\n<div><strong>Fabric not included.&nbsp;Students should bring 3-4 yards of fleece fabric. All other materials are provided.</strong></div>\n<div>&nbsp;</div>\n<div><em>Skill Level:&nbsp;Basic machine sewing skills; either Roundhouse Sewing 101 or some sewing experience.</em></div>\n<div><em><br></em></div>\n<div><em>Max 5 students.</em></div>\n<div>&nbsp;</div>\n<div><em>Ages: 12+. Students under 15 must be accompanied by an adult.</em></div>\n<div>&nbsp;</div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
+   "classGroupId": "csch_113QRWkf6Krz16jmbm",
+   "capacity": 5,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 5,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4fX",
+   "classServiceId": "csvc_113QRWkf6Krz16j8gU",
+   "startDateTime": "2027-03-13T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-03-13T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz16j3A3",
+     "displayLabel": "Judi Morales"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-23T08:00:00Z",
+   "bookingWindowEnd": "2027-03-13T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Enrollment",
    "pickASpotEnabled": false,
    "room": null,
    "roomLayout": null,

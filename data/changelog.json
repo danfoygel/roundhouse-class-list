@@ -1386,5 +1386,13 @@
    "was_capacity": 5,
    "capacity": 4
   }
+ },
+ {
+  "at": "2026-12-23T05:58:50Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16tBke",
+  "name": "Upcycled Handsewing: Make a Winter Wrap",
+  "start": "2027-01-30T01:30:00Z",
+  "kind": "c"
  }
 ]

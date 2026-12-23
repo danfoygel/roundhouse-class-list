@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-22T23:04:39Z",
+  "fetched_at": "2026-12-23T05:58:50Z",
   "widget_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/d2308654707/schedule",
   "timezone": "America/Los_Angeles",
   "first_day": "2026-12-22",
@@ -1779,7 +1779,7 @@
   {
    "id": "cinst_113QRWkf6Krz16t72_",
    "name": "Learn to Sew: Hem your Pants - 1 Day - $55",
-   "description": "<p style=\"text-align: left\"><strong>Learn to Sew: Hem Your Pants</strong></p><p style=\"text-align: left\"><strong>1 Day, 3 hours - $65</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Give your pants the perfect fit and learn a practical sewing skill! In this class, you’ll learn how to measure, pin, and hem your own pants for a neat, professional finish. Bring along a pair of pants that need shortening and gain the skills and confidence to make simple clothing alterations at home.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please bring the pants you would like to alter. All other materials are provided. Appropriate for: Beginner, Intermediate.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><em>Ages: 12+. Students aged 15 and under must be accompanied by an adult.</em></p><p style=\"text-align: left\"><em>Maximum 6 students.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "description": "<p style=\"text-align: left\"><strong>Learn to Sew: Hem Your Pants</strong></p><p style=\"text-align: left\"><strong>1 Day, 3 hours - $55</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Give your pants the perfect fit and learn a practical sewing skill! In this class, you’ll learn how to measure, pin, and hem your own pants for a neat, professional finish. Bring along a pair of pants that need shortening and gain the skills and confidence to make simple clothing alterations at home.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please bring the pants you would like to alter. All other materials are provided. Appropriate for: Beginner, Intermediate.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><em>Ages: 12+. Students aged 15 and under must be accompanied by an adult.</em></p><p style=\"text-align: left\"><em>Maximum 6 students.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
    "classGroupId": "csch_113QRWkf6Krz16jmLW",
    "capacity": 6,
    "numberRegistered": 4,
@@ -3960,6 +3960,77 @@
    "earlyAccessUpToDays": null,
    "earlyAccessMembershipIds": [],
    "type": "Enrollment",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tBke",
+   "name": "Upcycled Handsewing: Make a Winter Wrap - 1 Day - $55",
+   "description": "<p style=\"text-align: left\"><strong>Upcycled Handsewing: Make a Winter Wrap - $55</strong></p><p style=\"text-align: left\">1 Day - 3 Hours</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Learn how to hand sew a cozy winter wrap out of upcycled sweaters, blankets and scarves. Students should bring upcycled chunky sweaters, scarves or blankets for the outside. We’ll provide knit lining and an assortment of yarns to work with. </p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><em>Beginners welcome. Maximum 10 students.</em></p><p style=\"text-align: left\"><em>Ages: 12 +. Students aged 15 and under must be accompanied by adult.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmZj",
+   "capacity": 10,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 10,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4PF",
+   "classServiceId": "csvc_113QRWkf6Krz16jDR8",
+   "startDateTime": "2027-01-30T01:30:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-30T04:30:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz16j3A3",
+     "displayLabel": "Judi Morales"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-22T08:00:00Z",
+   "bookingWindowEnd": "2027-01-30T01:30:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
    "pickASpotEnabled": false,
    "room": null,
    "roomLayout": null,

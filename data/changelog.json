@@ -1458,5 +1458,21 @@
   "name": "Sewing 102: Make Your Own Onesie",
   "start": "2027-03-13T01:30:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-12-24T06:01:26Z",
+  "type": "removed",
+  "class_id": "cinst_113QRWkf6Krz16tBsm",
+  "name": "Ceramics Skill-Building: Surface Carving Techniques",
+  "start": "2027-01-24T01:30:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-24T06:01:26Z",
+  "type": "removed",
+  "class_id": "cinst_113QRWkf6Krz16tBrk",
+  "name": "Ceramics: Intro to Handbuilding",
+  "start": "2027-01-26T17:00:00Z",
+  "kind": "c"
  }
 ]

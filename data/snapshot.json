@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-23T22:55:02Z",
+  "fetched_at": "2026-12-24T06:01:26Z",
   "widget_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/d2308654707/schedule",
   "timezone": "America/Los_Angeles",
   "first_day": "2026-12-23",
@@ -503,77 +503,6 @@
   }
  ],
  "classes": [
-  {
-   "id": "cinst_113QRWkf6Krz16t5YY",
-   "name": "CNC Boss Laser Mentor Hours - Members Only",
-   "description": "<p style=\"text-align: left\"><strong>CNC Boss Laser Mentor Hours are to help active Roundhouse members who have taken our CNC Boss Laser 101 course and need guidance on a project.</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Come with your design and materials ready to work with our expert volunteers for mentored help on Lightburn and Boss Laser machine operation. Free to members.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please only sign up if you need guidance on a project and for one hour and leave space for everyone.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>You MUST have taken our Boss Laser 101 workshop and be an active Roundhouse Member in order to sign up for Mentor Hours.</strong></p>",
-   "classGroupId": "csch_113QRWkf6Krz16jkgs",
-   "capacity": 1,
-   "numberRegistered": 1,
-   "availableOnlineBookings": 0,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j4SJ",
-   "classServiceId": "csvc_113QRWkf6Krz16jB7s",
-   "startDateTime": "2026-12-24T00:00:00.0000000Z",
-   "duration": 90,
-   "endDateTime": "2026-12-24T01:30:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFa1C",
-     "displayLabel": "James  Cole"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    },
-    "address": {
-     "street": "12116 Chandelle Way, Suite E3",
-     "addressLine2": "",
-     "city": "Truckee",
-     "state": "CA",
-     "postalCode": "96161",
-     "country": "US"
-    },
-    "phone": "5305824007",
-    "phoneExtension": null,
-    "amenities": []
-   },
-   "bookable": false,
-   "waitlistable": true,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-23T08:00:00Z",
-   "bookingWindowEnd": "2026-12-24T00:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": [],
-   "classInfo": {
-    "levelName": null,
-    "prerequisiteNote": null,
-    "clientTypes": null,
-    "age": null,
-    "isSubstitute": false
-   },
-   "startingPrice": null
-  },
   {
    "id": "cinst_113QRWkf6Krz16t4cd",
    "name": "Textiles Open Studio - Members Only",
@@ -3410,77 +3339,6 @@
    "startingPrice": null
   },
   {
-   "id": "cinst_113QRWkf6Krz16tBsm",
-   "name": "Ceramics Skill-Building: Surface Carving Techniques - 1 Day - $75",
-   "description": "<p style=\"text-align: left\">Ceramics Skill-Building: Trimming &amp; Surface Carving - $75</p><p style=\"text-align: left\">1 Day, 3 hours</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>Participants must have taken Ceramics 101 or have a basic level of ceramic knowledge and experience.</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This one-day class with our wonderful volunteer and ceramics artist, David VanderJagt, will cover the essential techniques of trimming and surface carving your greenware pieces. Learn how to refine the foot and form of your pieces through trimming, then explore decorative surface carving methods to add texture and personal style, and lighten your pieces.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>What to Bring: </strong>Please bring 2–4 leather-hard pieces ready to trim. Tools will be provided, but feel free to bring your own favorites.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong>Prerequisite:</strong> Some ceramics experience is required. This class is perfect for students who are ready to refine their work and add creative surface details.</p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\"><em>Max students: 5</em></p><p style=\"text-align: left\"><em>Ages 12 and above. All students aged 15 and under must be accompanied by an adult.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.</p><p style=\"text-align: left\"><br>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org.</p>",
-   "classGroupId": "csch_113QRWkf6Krz16jmdo",
-   "capacity": 5,
-   "numberRegistered": 0,
-   "availableOnlineBookings": 5,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j5A1",
-   "classServiceId": "csvc_113QRWkf6Krz16jBpZ",
-   "startDateTime": "2027-01-24T01:30:00.0000000Z",
-   "duration": 180,
-   "endDateTime": "2027-01-24T04:30:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFZcp",
-     "displayLabel": "David  VanderJagt"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    },
-    "address": {
-     "street": "12116 Chandelle Way, Suite E3",
-     "addressLine2": "",
-     "city": "Truckee",
-     "state": "CA",
-     "postalCode": "96161",
-     "country": "US"
-    },
-    "phone": "5305824007",
-    "phoneExtension": null,
-    "amenities": []
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-23T08:00:00Z",
-   "bookingWindowEnd": "2027-01-24T01:30:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": [],
-   "classInfo": {
-    "levelName": null,
-    "prerequisiteNote": null,
-    "clientTypes": null,
-    "age": null,
-    "isSubstitute": false
-   },
-   "startingPrice": null
-  },
-  {
    "id": "cinst_113QRWkf6Krz16t6ih",
    "name": "Wood Shop 102:  Make a Picture Frame - 2 Days - $145",
    "description": "<div><strong>Wood Shop 102: Make a Picture Frame</strong></div>\n<div><strong>2 Days - $145</strong></div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Wood Shop 101 or previous wood shop experience</strong></div>\n<div>&nbsp;</div>\n<div>The broad goal for this 2-day course is to help students cultivate the skills, knowledge, and attitudes necessary to start and troubleshoot intermediate woodshop projects.</div>\n<div>&nbsp;</div>\n<div>The course includes the fundamental woodshop machines: Planer, Jointer, Router, and Drum Sander. Students will get hands-on experience with these woodshop tools and machines, and learn how to make a picture frame by the end of the workshop.</div>\n<div>&nbsp;</div>\n<div><strong>This course counts as a safety checkout for members.</strong></div>\n<p>At the end of the course, students will be able to:</p>\n<ul>\n<li>Learn, have fun, and safely create projects in the woodshop, while also managing expectations</li>\n<li>Square a rough sawn or reclaimed piece of wood with the joiner and planer</li>\n<li>Set up and use a router to finish an edge</li>\n<li>Use a jig on the table saw to create a specialized cut (Wood insert - 45-degree jig on table saw)</li>\n<li>Use the biscuit joiner to add strength to a wood joint</li>\n<li>Create finer finish miter joints</li>\n<li>Select and apply finishes to woods (Teak or linseed oil)</li>\n<li>Use appropriate tools of the Wood Shop to prepare, clean, and dimension wood to create a picture frame (potentially with reclaimed wood)</li>\n<li>Be a steward of the Wood Shop</li>\n<li>Clean up thoroughly after using the Wood Shop</li>\n</ul>\n<div>Ages 12 and above. All youth under the age of 16 must be chaperoned by an adult also taking the class.</div>\n<div>&nbsp;</div>\n<div>Maximum 4 students.</div>\n<div>&nbsp;</div>\n<div><strong>Prerequisites: Woodshop 101 or intermediate woodworking skills.</strong></div>\n<div><strong><br></strong></div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
@@ -3743,77 +3601,6 @@
    "isBookableOnline": true,
    "bookingWindowStart": "2026-12-23T08:00:00Z",
    "bookingWindowEnd": "2027-01-26T01:30:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Enrollment",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": [],
-   "classInfo": {
-    "levelName": null,
-    "prerequisiteNote": null,
-    "clientTypes": null,
-    "age": null,
-    "isSubstitute": false
-   },
-   "startingPrice": null
-  },
-  {
-   "id": "cinst_113QRWkf6Krz16tBrk",
-   "name": "Ceramics: Intro to Handbuilding - 3 days - $150",
-   "description": "<div><strong>Ceramics: Intro to Handbuilding</strong></div>\n<div>3 consecutive Tuesdays, 3 hours each session</div>\n<div>&nbsp;</div>\n<div>Experience making handbuilt sculptural and functional forms in clay with our very own ceramics expert, David VanderJagt! Handbuilding is a ceramics technique that allows you to create forms with clay and your hands, without using a throwing wheel.&nbsp;</div>\n<div>\n<p>In this introductory course, you will learn the basic handbuilding techniques of pinching, coiling, attachments, and slab rolling. You will leave with a solid foundation in working with clay and the ability to apply your new skill set so you can independently make your own functional handbuilt pieces.&nbsp;</p>\n<p><em>Maximum 6 students. All materials included during class.</em></p>\n<p><em>Ages 12 and above. Students aged 15 and under must be accompanied by an adult.</em></p>\n<p>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p>\n<p>Please be advised that when signing up for the WAITLIST, you will be charged for the class. Should a space not open up, your fee will be a credit on your account for a future class. If you wish for a refund instead of a class credit, you will need to call us during business hours at 530-582-4007 after the class has started.</p>\n<p>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n</div>",
-   "classGroupId": "csch_113QRWkf6Krz16jmcn",
-   "capacity": 6,
-   "numberRegistered": 0,
-   "availableOnlineBookings": 6,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j4gY",
-   "classServiceId": "csvc_113QRWkf6Krz16jB4p",
-   "startDateTime": "2027-01-26T17:00:00.0000000Z",
-   "duration": 180,
-   "endDateTime": "2027-01-26T20:00:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFZcp",
-     "displayLabel": "David  VanderJagt"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    },
-    "address": {
-     "street": "12116 Chandelle Way, Suite E3",
-     "addressLine2": "",
-     "city": "Truckee",
-     "state": "CA",
-     "postalCode": "96161",
-     "country": "US"
-    },
-    "phone": "5305824007",
-    "phoneExtension": null,
-    "amenities": []
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-23T08:00:00Z",
-   "bookingWindowEnd": "2027-01-26T17:00:00Z",
    "earlyAccessOpensAt": null,
    "earlyAccessUpToDays": null,
    "earlyAccessMembershipIds": [],

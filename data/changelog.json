@@ -1490,5 +1490,101 @@
   "name": "Ceramics: Intro to Handbuilding",
   "start": "2027-01-26T17:00:00Z",
   "kind": "c"
+ },
+ {
+  "at": "2026-12-28T06:28:01Z",
+  "type": "time_changed",
+  "class_id": "cinst_113QRWkf6Krz16sKyi",
+  "name": "Public Tour - Come check out the space",
+  "start": "2027-01-02T21:30:00Z",
+  "kind": "p",
+  "detail": {
+   "was_start": "2027-01-02T21:00:00Z",
+   "was_start_label": "Sat Jan 2, 2027, 1:00 PM"
+  }
+ },
+ {
+  "at": "2026-12-28T06:28:01Z",
+  "type": "time_changed",
+  "class_id": "cinst_113QRWkf6Krz16sKzj",
+  "name": "Public Tour - Come check out the space",
+  "start": "2027-01-09T21:30:00Z",
+  "kind": "p",
+  "detail": {
+   "was_start": "2027-01-09T21:00:00Z",
+   "was_start_label": "Sat Jan 9, 2027, 1:00 PM"
+  }
+ },
+ {
+  "at": "2026-12-28T06:28:01Z",
+  "type": "time_changed",
+  "class_id": "cinst_113QRWkf6Krz16sL1k",
+  "name": "Public Tour - Come check out the space",
+  "start": "2027-01-16T21:30:00Z",
+  "kind": "p",
+  "detail": {
+   "was_start": "2027-01-16T21:00:00Z",
+   "was_start_label": "Sat Jan 16, 2027, 1:00 PM"
+  }
+ },
+ {
+  "at": "2026-12-28T06:28:01Z",
+  "type": "time_changed",
+  "class_id": "cinst_113QRWkf6Krz16sL2m",
+  "name": "Public Tour - Come check out the space",
+  "start": "2027-01-23T21:30:00Z",
+  "kind": "p",
+  "detail": {
+   "was_start": "2027-01-23T21:00:00Z",
+   "was_start_label": "Sat Jan 23, 2027, 1:00 PM"
+  }
+ },
+ {
+  "at": "2026-12-28T06:28:01Z",
+  "type": "time_changed",
+  "class_id": "cinst_113QRWkf6Krz16sL7r",
+  "name": "Public Tour - Come check out the space",
+  "start": "2027-02-27T21:30:00Z",
+  "kind": "p",
+  "detail": {
+   "was_start": "2027-02-27T21:00:00Z",
+   "was_start_label": "Sat Feb 27, 2027, 1:00 PM"
+  }
+ },
+ {
+  "at": "2026-12-28T06:28:01Z",
+  "type": "time_changed",
+  "class_id": "cinst_113QRWkf6Krz16sL8s",
+  "name": "Public Tour - Come check out the space",
+  "start": "2027-03-06T21:30:00Z",
+  "kind": "p",
+  "detail": {
+   "was_start": "2027-03-06T21:00:00Z",
+   "was_start_label": "Sat Mar 6, 2027, 1:00 PM"
+  }
+ },
+ {
+  "at": "2026-12-28T06:28:01Z",
+  "type": "time_changed",
+  "class_id": "cinst_113QRWkf6Krz16sL9t",
+  "name": "Public Tour - Come check out the space",
+  "start": "2027-03-13T21:30:00Z",
+  "kind": "p",
+  "detail": {
+   "was_start": "2027-03-13T21:00:00Z",
+   "was_start_label": "Sat Mar 13, 2027, 1:00 PM"
+  }
+ },
+ {
+  "at": "2026-12-28T06:28:01Z",
+  "type": "time_changed",
+  "class_id": "cinst_113QRWkf6Krz16sLAu",
+  "name": "Public Tour - Come check out the space",
+  "start": "2027-03-20T20:30:00Z",
+  "kind": "p",
+  "detail": {
+   "was_start": "2027-03-20T20:00:00Z",
+   "was_start_label": "Sat Mar 20, 2027, 1:00 PM"
+  }
  }
 ]

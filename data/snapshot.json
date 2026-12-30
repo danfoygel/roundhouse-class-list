@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-29T19:56:33Z",
+  "fetched_at": "2026-12-30T06:22:01Z",
   "widget_url": "https://go.mindbodyonline.com/book/widgets/schedules/view/d2308654707/schedule",
   "timezone": "America/Los_Angeles",
   "first_day": "2026-12-29",
@@ -504,143 +504,6 @@
  ],
  "classes": [
   {
-   "id": "cinst_113QRWkf6Krz16t4cd",
-   "name": "Textiles Open Studio - Members Only",
-   "description": "<p style=\"text-align: left\"><strong>Textiles Open Studio - Members Only</strong></p><p style=\"text-align: left\">&nbsp;</p><p style=\"text-align: left\">Come down to sew with our textiles volunteers, Judi Morales and Bella Brinkman. Bring your own projects and get mentored help, or be set up with a fun project using our large fabric supply.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This class is for active Roundhouse members who have been safety checked out in the textiles shop. If you are new to sewing, please take Sewing 101 or one of our Learn to Sew project-based classes before attending Open Studio.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">You can also bring your own machine and get a hands-on tutorial of the great things your machine can do!</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">We kindly request you only book ONE Open Studio Session per Friday to leave space for all to enjoy.</p><p style=\"text-align: left\"><br>Limited to two people per session. Free to members only.</p><p style=\"text-align: left\">Ages 12 and over. Students under 15 must be accompanied by adult.<br>Maximum 2 students.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
-   "classGroupId": "csch_113QRWkf6Krz16jkbn",
-   "capacity": 2,
-   "numberRegistered": 0,
-   "availableOnlineBookings": 2,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j4E6",
-   "classServiceId": "csvc_113QRWkf6Krz16jBN7",
-   "startDateTime": "2026-12-29T20:00:00.0000000Z",
-   "duration": 120,
-   "endDateTime": "2026-12-29T22:00:00.0000000Z",
-   "staff": [
-    {
-     "id": "sspec_113QRWkf6Krz9wFcz8",
-     "displayLabel": "Bella Brinkman"
-    }
-   ],
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    },
-    "address": {
-     "street": "12116 Chandelle Way, Suite E3",
-     "addressLine2": "",
-     "city": "Truckee",
-     "state": "CA",
-     "postalCode": "96161",
-     "country": "US"
-    },
-    "phone": "5305824007",
-    "phoneExtension": null,
-    "amenities": []
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": false,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-29T08:00:00Z",
-   "bookingWindowEnd": "2026-12-29T20:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": [],
-   "classInfo": {
-    "levelName": null,
-    "prerequisiteNote": null,
-    "clientTypes": null,
-    "age": null,
-    "isSubstitute": false
-   },
-   "startingPrice": null
-  },
-  {
-   "id": "cinst_113QRWkf6Krz16syEL",
-   "name": "Metal Shop Mentor Hours - Members Only",
-   "description": "<div><strong>Metal Shop Mentor Hours - Members Only</strong></div>\n<div>&nbsp;</div>\n<div>Metal Shop Mentor Hours is a dedicated time for active Roundhouse members who have completed their Metal Shop safety checkout to work on projects with our expert Shop Technician, Chris Cumberworth. Get help with tools and techniques, troubleshoot your ideas, and build your confidence in the shop to work independently.</div>\n<div>&nbsp;</div>\n<div>Bring your project, materials, and questions! Please Slack message Chris ahead of time with your project so he can be prepared.</div>\n<div>&nbsp;</div>\n<div>Free to Members Only. You must book your spot in advance.</div>\n<div>&nbsp;</div>\n<div>Members must be active and have taken Metal Shop 101 or Welding classes, or have successfully passed a metal shop safety checkout.</div>\n<div>&nbsp;</div>\n<div>To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or WAITLIST button, the class and waitlist are full.<br>Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.\n<p>Please note that we may take photos during the workshop to use for future marketing. If you do not wish to be photographed, please email info@truckeeroundhouse.org</p>\n<p>&nbsp;</p>\n</div>",
-   "classGroupId": "csch_113QRWkf6Krz16jk3E",
-   "capacity": 1,
-   "numberRegistered": 0,
-   "availableOnlineBookings": 1,
-   "sessionTypeId": "ctype_113QRWkf6Krz16j4KB",
-   "classServiceId": "csvc_113QRWkf6Krz16jD5o",
-   "startDateTime": "2026-12-29T22:00:00.0000000Z",
-   "duration": 60,
-   "endDateTime": "2026-12-29T23:00:00.0000000Z",
-   "staff": null,
-   "location": {
-    "id": "loc_113QRWkf6Krz16j2xr",
-    "name": "Truckee Roundhouse",
-    "localeDetails": {
-     "timeZone": "America/Los_Angeles",
-     "cultureName": "en-US",
-     "currency": {
-      "currencyCode": "USD",
-      "currencySymbol": "$$",
-      "isoDecimalDigits": 2,
-      "subUnitMultiplier": 100
-     }
-    },
-    "address": {
-     "street": "12116 Chandelle Way, Suite E3",
-     "addressLine2": "",
-     "city": "Truckee",
-     "state": "CA",
-     "postalCode": "96161",
-     "country": "US"
-    },
-    "phone": "5305824007",
-    "phoneExtension": null,
-    "amenities": []
-   },
-   "bookable": true,
-   "waitlistable": false,
-   "cancelled": true,
-   "isBookableOnline": true,
-   "bookingWindowStart": "2026-12-29T08:00:00Z",
-   "bookingWindowEnd": "2026-12-29T22:00:00Z",
-   "earlyAccessOpensAt": null,
-   "earlyAccessUpToDays": null,
-   "earlyAccessMembershipIds": [],
-   "type": "Class",
-   "pickASpotEnabled": false,
-   "room": null,
-   "roomLayout": null,
-   "PASClassId": null,
-   "roomName": null,
-   "themeName": null,
-   "isTbd": false,
-   "restrictedToMemberships": [],
-   "classInfo": {
-    "levelName": null,
-    "prerequisiteNote": null,
-    "clientTypes": null,
-    "age": null,
-    "isSubstitute": false
-   },
-   "startingPrice": null
-  },
-  {
    "id": "cinst_113QRWkf6Krz16sKyi",
    "name": "Public Tour - Come Check Out the Space",
    "description": "<div>This is a great opportunity to check out the space and learn about the great equipment, classes and community that we offer at the Roundhouse. Most tours last about 20 minutes.</div>",
@@ -713,8 +576,8 @@
   },
   {
    "id": "cinst_113QRWkf6Krz16t863",
-   "name": "Crochet Open Studio - Free to Member, $45 Non-Members",
-   "description": "<p style=\"text-align: left\"><strong>Crochet Open Studio</strong></p><p style=\"text-align: left\"><strong>Free to Member, $45 Non-Members</strong></p><p style=\"text-align: left\"><strong>3 Hours</strong></p><p style=\"text-align: left\"><strong>&nbsp;</strong></p><p style=\"text-align: left\">Come down to crochet with our volunteer and crochet instructor, Jane Rudolph-Bloom. Bring your own projects and get mentored help or just enjoy some socialization while you crochet.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This Open Studio is for those who have some crochet experience. If you are new to crochet, please take Crochet 101 or a beginning-level crochet class.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">First Mondays of every month from 5pm - 8pm.</p><p style=\"text-align: left\">12 and over. Under 15 must be accompanied by an adult.</p><p style=\"text-align: left\">Maximum 4 students</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong><em>Accessibility:</em></strong><em> This class is scheduled to take place in our upstairs classroom, which is accessible by stairs only (no elevator or lift). If needed, we will relocate the class to an accessible downstairs space. To request the downstairs space, or any other reasonable accommodations, please email </em><a target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span style=\"color: inherit\"><em>ruby@truckeeroundhouse.org</em></span></a><em>. No explanation is required.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "name": "Crochet Open Studio - Free to Members, $45 Non-Members",
+   "description": "<p style=\"text-align: left\"><strong>Crochet Open Studio</strong></p><p style=\"text-align: left\"><strong>Free to Member, $45 Non-Members</strong></p><p style=\"text-align: left\"><strong>3 Hours</strong></p><p style=\"text-align: left\"><strong>*Must have previous experience or have taken Crochet 101</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Come down to crochet with our volunteer and crochet instructor, Jane Rudolph-Bloom. Bring your own projects and get mentored help or just enjoy some socialization while you crochet.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This Open Studio is for those who have some crochet experience. If you are new to crochet, please take Crochet 101 or a beginning-level crochet class.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">First Mondays of every month from 5pm - 8pm.</p><p style=\"text-align: left\">12 and over. Under 15 must be accompanied by an adult.</p><p style=\"text-align: left\">Maximum 4 students</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong><em>Accessibility:</em></strong><em> This class is scheduled to take place in our upstairs classroom, which is accessible by stairs only (no elevator or lift). If needed, we will relocate the class to an accessible downstairs space. To request the downstairs space, or any other reasonable accommodations, please email </em><span style=\"color: inherit\"><em>ruby@truckeeroundhouse.org</em></span><em>. No explanation is required.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
    "classGroupId": "csch_113QRWkf6Krz16jmWg",
    "capacity": 4,
    "numberRegistered": 0,
@@ -728,6 +591,77 @@
     {
      "id": "sspec_113QRWkf6Krz9wFb5F",
      "displayLabel": "Jane Rudolph-Bloom"
+    }
+   ],
+   "location": {
+    "id": "loc_113QRWkf6Krz16j2xr",
+    "name": "Truckee Roundhouse",
+    "localeDetails": {
+     "timeZone": "America/Los_Angeles",
+     "cultureName": "en-US",
+     "currency": {
+      "currencyCode": "USD",
+      "currencySymbol": "$$",
+      "isoDecimalDigits": 2,
+      "subUnitMultiplier": 100
+     }
+    },
+    "address": {
+     "street": "12116 Chandelle Way, Suite E3",
+     "addressLine2": "",
+     "city": "Truckee",
+     "state": "CA",
+     "postalCode": "96161",
+     "country": "US"
+    },
+    "phone": "5305824007",
+    "phoneExtension": null,
+    "amenities": []
+   },
+   "bookable": true,
+   "waitlistable": false,
+   "cancelled": false,
+   "isBookableOnline": true,
+   "bookingWindowStart": "2026-12-29T08:00:00Z",
+   "bookingWindowEnd": "2027-01-05T01:00:00Z",
+   "earlyAccessOpensAt": null,
+   "earlyAccessUpToDays": null,
+   "earlyAccessMembershipIds": [],
+   "type": "Class",
+   "pickASpotEnabled": false,
+   "room": null,
+   "roomLayout": null,
+   "PASClassId": null,
+   "roomName": null,
+   "themeName": null,
+   "isTbd": false,
+   "restrictedToMemberships": [],
+   "classInfo": {
+    "levelName": null,
+    "prerequisiteNote": null,
+    "clientTypes": null,
+    "age": null,
+    "isSubstitute": false
+   },
+   "startingPrice": null
+  },
+  {
+   "id": "cinst_113QRWkf6Krz16tBuo",
+   "name": "Knitting Open Studio - Free to Members, $45 Non-Members - Must Have Previous Knitting Experieince",
+   "description": "<p style=\"text-align: left\"><strong>Knitting Open Studio</strong></p><p style=\"text-align: left\"><strong>Free to Member, $45 Non-Members</strong></p><p style=\"text-align: left\"><strong>3 Hours</strong></p><p style=\"text-align: left\"><strong>*Must have previous experience</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Come knit with our volunteer, Terry Chang! Bring your own projects and get mentored help or just enjoy some socialization while you knit.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This Open Studio is for those who have some knitting experience. This is not a class, but for mentored guidance on a pattern and socialization.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">First Mondays of every month from 5pm - 8pm.</p><p style=\"text-align: left\">12 and over. Under 15 must be accompanied by an adult.</p><p style=\"text-align: left\">Maximum 4 students</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong><em>Accessibility:</em></strong><em> This class is scheduled to take place in our upstairs classroom, which is accessible by stairs only (no elevator or lift). If needed, we will relocate the class to an accessible downstairs space. To request the downstairs space, or any other reasonable accommodations, please email </em><span style=\"color: inherit\"><em>ruby@truckeeroundhouse.org</em></span><em>. No explanation is required.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "classGroupId": "csch_113QRWkf6Krz16jmfq",
+   "capacity": 4,
+   "numberRegistered": 0,
+   "availableOnlineBookings": 4,
+   "sessionTypeId": "ctype_113QRWkf6Krz16j4pg",
+   "classServiceId": "csvc_113QRWkf6Krz16jDTA",
+   "startDateTime": "2027-01-05T01:00:00.0000000Z",
+   "duration": 180,
+   "endDateTime": "2027-01-05T04:00:00.0000000Z",
+   "staff": [
+    {
+     "id": "sspec_113QRWkf6Krz9wFcPY",
+     "displayLabel": "Terry Chang"
     }
    ],
    "location": {
@@ -4476,8 +4410,8 @@
   },
   {
    "id": "cinst_113QRWkf6Krz16t874",
-   "name": "Crochet Open Studio - Free to Member, $45 Non-Members",
-   "description": "<p style=\"text-align: left\"><strong>Crochet Open Studio</strong></p><p style=\"text-align: left\"><strong>Free to Member, $45 Non-Members</strong></p><p style=\"text-align: left\"><strong>3 Hours</strong></p><p style=\"text-align: left\"><strong>&nbsp;</strong></p><p style=\"text-align: left\">Come down to crochet with our volunteer and crochet instructor, Jane Rudolph-Bloom. Bring your own projects and get mentored help or just enjoy some socialization while you crochet.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This Open Studio is for those who have some crochet experience. If you are new to crochet, please take Crochet 101 or a beginning-level crochet class.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">First Mondays of every month from 5pm - 8pm.</p><p style=\"text-align: left\">12 and over. Under 15 must be accompanied by an adult.</p><p style=\"text-align: left\">Maximum 4 students</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong><em>Accessibility:</em></strong><em> This class is scheduled to take place in our upstairs classroom, which is accessible by stairs only (no elevator or lift). If needed, we will relocate the class to an accessible downstairs space. To request the downstairs space, or any other reasonable accommodations, please email </em><a target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span style=\"color: inherit\"><em>ruby@truckeeroundhouse.org</em></span></a><em>. No explanation is required.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
+   "name": "Crochet Open Studio - Free to Members, $45 Non-Members",
+   "description": "<p style=\"text-align: left\"><strong>Crochet Open Studio</strong></p><p style=\"text-align: left\"><strong>Free to Member, $45 Non-Members</strong></p><p style=\"text-align: left\"><strong>3 Hours</strong></p><p style=\"text-align: left\"><strong>*Must have previous experience or have taken Crochet 101</strong></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Come down to crochet with our volunteer and crochet instructor, Jane Rudolph-Bloom. Bring your own projects and get mentored help or just enjoy some socialization while you crochet.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">This Open Studio is for those who have some crochet experience. If you are new to crochet, please take Crochet 101 or a beginning-level crochet class.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">First Mondays of every month from 5pm - 8pm.</p><p style=\"text-align: left\">12 and over. Under 15 must be accompanied by an adult.</p><p style=\"text-align: left\">Maximum 4 students</p><p style=\"text-align: left\"></p><p style=\"text-align: left\"><strong><em>Accessibility:</em></strong><em> This class is scheduled to take place in our upstairs classroom, which is accessible by stairs only (no elevator or lift). If needed, we will relocate the class to an accessible downstairs space. To request the downstairs space, or any other reasonable accommodations, please email </em><span style=\"color: inherit\"><em>ruby@truckeeroundhouse.org</em></span><em>. No explanation is required.</em></p><p style=\"text-align: left\"></p><p style=\"text-align: left\">To register, click on the BOOK button. If the class is full, you can add your name to the waitlist. If there is no BOOK or button, the class and waitlist are full.</p><p style=\"text-align: left\"></p><p style=\"text-align: left\">Cancellations made 72 hours or more in advance will receive a Roundhouse class credit. Cancellations made 72 hours or less are non-refundable and non-transferable. Roundhouse class credit may be issued for medical or family emergencies. Due to our limited class sizes, we kindly ask that you give us as much advance notice as possible -- not showing up for a class without communication affects our ability to offer valuable programming to our community.</p>",
    "classGroupId": "csch_113QRWkf6Krz16jmXh",
    "capacity": 4,
    "numberRegistered": 0,

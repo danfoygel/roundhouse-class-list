@@ -1634,5 +1634,13 @@
    "was_start": "2027-02-20T21:00:00Z",
    "was_start_label": "Sat Feb 20, 2027, 1:00 PM"
   }
+ },
+ {
+  "at": "2026-12-30T06:22:01Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16tBuo",
+  "name": "Knitting Open Studio - Must Have Previous Knitting Experieince",
+  "start": "2027-01-05T01:00:00Z",
+  "kind": "m"
  }
 ]

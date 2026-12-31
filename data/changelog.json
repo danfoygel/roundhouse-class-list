@@ -1650,5 +1650,37 @@
   "name": "Knitting Open Studio - Must Have Previous Knitting Experieince",
   "start": "2027-02-02T01:00:00Z",
   "kind": "m"
+ },
+ {
+  "at": "2026-12-31T19:49:29Z",
+  "type": "capacity_changed",
+  "class_id": "cinst_113QRWkf6Krz16t6ts",
+  "name": "Sewing 101 - Practical Sewing Fundamentals",
+  "start": "2027-01-12T17:00:00Z",
+  "kind": "c",
+  "detail": {
+   "was_capacity": 4,
+   "capacity": 5
+  }
+ },
+ {
+  "at": "2026-12-31T19:49:29Z",
+  "type": "added",
+  "class_id": "cinst_113QRWkf6Krz16tBwq",
+  "name": "Sewing 102: Patterns",
+  "start": "2027-01-16T01:00:00Z",
+  "kind": "c"
+ },
+ {
+  "at": "2026-12-31T19:49:29Z",
+  "type": "capacity_changed",
+  "class_id": "cinst_113QRWkf6Krz16t6ut",
+  "name": "Sewing 101 - Practical Sewing Fundamentals",
+  "start": "2027-01-19T17:00:00Z",
+  "kind": "c",
+  "detail": {
+   "was_capacity": 4,
+   "capacity": 5
+  }
  }
 ]
